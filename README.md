@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-02 18:22 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-02 20:30 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -26,6 +26,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-59367](https://cveprofessor.com/cve/CVE-2026-59367)** | `9.4` | 🔴 CRITICAL | `2026-12-02` | The embedded LDAP server provided by the spring-ldap-test artifact listens on every network interface of the host and accepts a… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-59367) |
 | **[CVE-2026-138723](https://cveprofessor.com/cve/CVE-2026-138723)** | `9.3` | 🔴 CRITICAL | `2026-12-02` | An improper initialization vulnerability in WatchGuard Endpoint Security's policy translation component allows an attacker able… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138723) |
 | **[CVE-2026-76812](https://cveprofessor.com/cve/CVE-2026-76812)** | `9.3` | 🔴 CRITICAL | `2026-12-02` | CKAN MCP Server is a tool for querying CKAN open data portals. Prior to version 0.4.110, on the project's shipped HTTP deployme… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-76812) |
+| **[CVE-2026-18543](https://cveprofessor.com/cve/CVE-2026-18543)** | `9.3` | 🔴 CRITICAL | `2026-12-02` | GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadget. An un… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-18543) |
 | **[CVE-2026-76092](https://cveprofessor.com/cve/CVE-2026-76092)** | `9.2` | 🔴 CRITICAL | `2026-12-02` | MCP Gateway allows easy and secure running and deployment of MCP servers. From version 0.25.0 to before version 0.43.1, when th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-76092) |
 | **[CVE-2026-138722](https://cveprofessor.com/cve/CVE-2026-138722)** | `9.2` | 🔴 CRITICAL | `2026-12-02` | An improper error handling vulnerability in WatchGuard Endpoint Security's rule translation component allows an attacker who ca… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138722) |
 | **[CVE-2026-141591](https://cveprofessor.com/cve/CVE-2026-141591)** | `9.2` | 🟠 HIGH | `2026-12-02` | mcp-fetch-server 1.1.0 before 1.2.0 contains a server-side request forgery vulnerability in validateUrl and validateResolvedIp… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-141591) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-125670](https://cveprofessor.com/cve/CVE-2026-125670)** | `8.8` | 🟠 HIGH | `2026-12-02` | Zohocorp ManageEngine ADManager Plus version below 8050 was affected by an authorization bypass vulnerability in the Mobile App… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-125670) |
 | **[CVE-2026-125682](https://cveprofessor.com/cve/CVE-2026-125682)** | `8.8` | 🟠 HIGH | `2026-12-02` | Zohocorp ManageEngine ADManager Plus version below 8043 was affected by an authenticated PowerShell command injection vulnerabi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-125682) |
 | **[CVE-2026-125684](https://cveprofessor.com/cve/CVE-2026-125684)** | `8.8` | 🟠 HIGH | `2026-12-02` | Zohocorp ManageEngine ADManager Plus version below 8043 was affected by authenticated XML External Entity (XXE) injection and b… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-125684) |
-| **[CVE-2026-142065](https://cveprofessor.com/cve/CVE-2026-142065)** | `8.8` | 🟠 HIGH | `2026-12-02` | FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2765 contains an OS command injection vulnerability in Mul… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-142065) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
