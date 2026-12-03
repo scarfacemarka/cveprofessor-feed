@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-03 15:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-03 17:22 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -33,8 +33,10 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-137837](https://cveprofessor.com/cve/CVE-2026-137837)** | `9.3` | 🔴 CRITICAL | `2026-12-03` | A stored cross-site scripting vulnerability in the XML sanitizer of Zimbra Collaboration Suite (ZCS) allows an unauthenticated… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-137837) |
 | **[CVE-2026-93648](https://cveprofessor.com/cve/CVE-2026-93648)** | `9.3` | 🔴 CRITICAL | `2026-12-03` | A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an unauthentic… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-93648) |
 | **[CVE-2026-133343](https://cveprofessor.com/cve/CVE-2026-133343)** | `9.3` | 🔴 CRITICAL | `2026-12-03` | Joomla Extension - onlinecommunityhub.nl - Unauthenticated SQL injection in products and categories views in ochSubscriptions e… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-133343) |
+| **[CVE-2026-77291](https://cveprofessor.com/cve/CVE-2026-77291)** | `9.3` | 🔴 CRITICAL | `2026-12-03` | The Janssen Project is an open-source identity and access management (IAM) platform. Prior to version 2.2.0, there is a reflect… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-77291) |
 | **[CVE-2026-119356](https://cveprofessor.com/cve/CVE-2026-119356)** | `9.1` | 🔴 CRITICAL | `2026-12-03` | IBM Concert 1.0 through 3.0.1.1 could allow a remote attacker to bypass security restrictions due to improper verification of t… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-119356) |
 | **[CVE-2026-115689](https://cveprofessor.com/cve/CVE-2026-115689)** | `9.1` | 🔴 CRITICAL | `2026-12-03` | Improper Authentication vulnerability in Apache Camel Netty HTTP component. This issue affects Apache Camel: from 4.0.0 before… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-115689) |
+| **[CVE-2026-144233](https://cveprofessor.com/cve/CVE-2026-144233)** | `9.1` | 🟠 HIGH | `2026-12-03` | RabbitMQ rabbitmq-server 4.2.9 before 4.2.13, 4.3.3 before 4.3.8, and 4.4.0 before 4.4.1 lacks caller authentication on the man… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144233) |
 | **[CVE-2026-10054](https://cveprofessor.com/cve/CVE-2026-10054)** | `8.8` | 🟠 HIGH | `2026-12-03` | ### Impact The Theia browser backend exposes privileged terminal RPC services over WebSocket (`/services/shell-terminal`, `/ser… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-10054) |
 | **[CVE-2026-126924](https://cveprofessor.com/cve/CVE-2026-126924)** | `8.8` | 🟠 HIGH | `2026-12-03` | IBM AIX 7.2, and 7.3 and VIOS 4.1 NIM could allow an authenticated attacker to execute valid NIM commands against other managed… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-126924) |
 | **[CVE-2026-120069](https://cveprofessor.com/cve/CVE-2026-120069)** | `8.8` | 🟠 HIGH | `2026-12-03` | IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to execute arbitrary code due to an AST denyl… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-120069) |
@@ -44,8 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-127067](https://cveprofessor.com/cve/CVE-2026-127067)** | `8.8` | 🟠 HIGH | `2026-12-03` | IBM Langflow OSS 1.0.0 through 1.13.0 could allow a remote authenticated attacker to obtain sensitive information, tamper with… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-127067) |
 | **[CVE-2026-128867](https://cveprofessor.com/cve/CVE-2026-128867)** | `8.8` | 🟠 HIGH | `2026-12-03` | IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-call interface is intended to let authenticated clients… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128867) |
 | **[CVE-2026-128876](https://cveprofessor.com/cve/CVE-2026-128876)** | `8.8` | 🟠 HIGH | `2026-12-03` | IBM Langflow OSS 1.0.0 through 1.13.0 Model Context Protocol (MCP) tool-listing interface is intended to advertise saved flows… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128876) |
-| **[CVE-2026-85027](https://cveprofessor.com/cve/CVE-2026-85027)** | `8.8` | 🟠 HIGH | `2026-12-03` | IBM InfoSphere Information Server 11.7.0.0 through 11.7.1.6 could allow a remote authenticated attacker to execute arbitrary co… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-85027) |
-| **[CVE-2026-133442](https://cveprofessor.com/cve/CVE-2026-133442)** | `8.8` | 🟠 HIGH | `2026-12-03` | Hibernate ORM 7.0.0.Beta2 through 7.2.25.Final, 7.3.0.CR1 through 7.4.16.Final, and 8.0.0.Alpha1 through 8.0.0.CR1 is vulnerabl… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-133442) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
