@@ -2,10 +2,13 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-02 22:40 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-03 01:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **[CVE-2026-142473](https://cveprofessor.com/cve/CVE-2026-142473)** | `7.3` | 🟠 HIGH | `2026-12-03` | A vulnerability has been found in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. Affected by this vulnerability is the func… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-142473) |
+| **[CVE-2026-142474](https://cveprofessor.com/cve/CVE-2026-142474)** | `7.3` | 🟠 HIGH | `2026-12-03` | A vulnerability was found in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. Affected by this issue is some unknown function… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-142474) |
+| **[CVE-2026-14535](https://cveprofessor.com/cve/CVE-2026-14535)** | `0.0` | 🟠 HIGH | `2026-12-03` | # Analysis The issue was confirmed and resolved in https://github.com/trailofbits/fickling/commit/41ce7cb01edd97072994039574a23… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-14535) |
 | **[CVE-2026-138716](https://cveprofessor.com/cve/CVE-2026-138716)** | `10.0` | 🔴 CRITICAL | `2026-12-02` | A stack-based buffer overflow vulnerability in the POP3 protocol parser used by WatchGuard Endpoint Security allows a remote, u… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138716) |
 | **[CVE-2026-138718](https://cveprofessor.com/cve/CVE-2026-138718)** | `10.0` | 🔴 CRITICAL | `2026-12-02` | A stack-based buffer overflow vulnerability in the POP3 proxy inspection driver in WatchGuard Endpoint Security allows a remote… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138718) |
 | **[CVE-2026-141353](https://cveprofessor.com/cve/CVE-2026-141353)** | `10.0` | 🔴 CRITICAL | `2026-12-02` | NASA Trick Simulation Environment prior to version 25.1.0 enables the  "variable server" function by default with no authentica… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-141353) |
@@ -43,9 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-142041](https://cveprofessor.com/cve/CVE-2026-142041)** | `9.1` | 🔴 CRITICAL | `2026-12-02` | A stack-based out-of-bounds write vulnerability in WatchGuard Endpoint Security's malware scanning engine allows a remote, unau… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-142041) |
 | **[CVE-2026-142327](https://cveprofessor.com/cve/CVE-2026-142327)** | `9.1` | 🔴 CRITICAL | `2026-12-02` | Artalk through 2.10.1 contains an authentication bypass vulnerability that allows remote attackers to take over administrator a… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-142327) |
 | **[CVE-2026-142488](https://cveprofessor.com/cve/CVE-2026-142488)** | `9.1` | 🔴 CRITICAL | `2026-12-02` | Weborf before 1.8 contains a missing authentication and path traversal vulnerability in the WebDAV copy_move() function that al… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-142488) |
-| **[CVE-2026-138114](https://cveprofessor.com/cve/CVE-2026-138114)** | `9.1` | 🔴 CRITICAL | `2026-12-02` | Improper authentication in the login feature in Devolutions Server 2026.3.15.0 and earlier allows an unauthenticated attacker t… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138114) |
-| **[CVE-2026-136858](https://cveprofessor.com/cve/CVE-2026-136858)** | `9.1` | 🔴 CRITICAL | `2026-12-02` | In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of aut… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-136858) |
-| **[CVE-2026-142096](https://cveprofessor.com/cve/CVE-2026-142096)** | `9.1` | 🟠 HIGH | `2026-12-02` | Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in php_swoole_redis_server_onReceive() that trusts u… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-142096) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
