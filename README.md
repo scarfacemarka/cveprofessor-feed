@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-04 06:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-04 09:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -23,6 +23,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-144665](https://cveprofessor.com/cve/CVE-2026-144665)** | `8.8` | 🟠 HIGH | `2026-12-04` | Supabase Studio before commit 0433eeb5f5cc (supabase/studio Docker image before 2026.06.01-sha-a4334a2) contains an SQL injecti… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144665) |
 | **[CVE-2026-105101](https://cveprofessor.com/cve/CVE-2026-105101)** | `8.8` | 🟠 HIGH | `2026-12-04` | An OS command injection vulnerability in the ping diagnostic function (InternetState.java) in Elinktek UZ801 4G LTE USB Dongle… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-105101) |
 | **[CVE-2026-105102](https://cveprofessor.com/cve/CVE-2026-105102)** | `8.8` | 🟠 HIGH | `2026-12-04` | An authentication bypass vulnerability in the Boa web interface of BDCOM routers allows unauthenticated attackers to download t… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-105102) |
+| **[CVE-2026-118966](https://cveprofessor.com/cve/CVE-2026-118966)** | `8.8` | 🟠 HIGH | `2026-12-04` | A missing authentication vulnerability in the SSH server of Nokia SR Linux allows an unauthenticated attacker with adjacent net… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-118966) |
 | **[CVE-2026-144572](https://cveprofessor.com/cve/CVE-2026-144572)** | `8.7` | 🟠 HIGH | `2026-12-04` | @libp2p/kad-dht through 16.4.11 contains a record validation bypass in verifyRecord that allows unauthenticated remote peers to… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144572) |
 | **[CVE-2026-144574](https://cveprofessor.com/cve/CVE-2026-144574)** | `8.7` | 🟠 HIGH | `2026-12-04` | geopy through 2.5.0 contains a regular expression denial of service vulnerability in Point.from_string() that allows remote att… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144574) |
 | **[CVE-2026-144590](https://cveprofessor.com/cve/CVE-2026-144590)** | `8.7` | 🟠 HIGH | `2026-12-04` | adm-zip through 0.6.1 contains a denial of service vulnerability that allows remote attackers to crash Node.js processes by sup… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144590) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-144617](https://cveprofessor.com/cve/CVE-2026-144617)** | `8.2` | 🟠 HIGH | `2026-12-04` | Traccar 6.13.0 before 6.18.0 contains a denial of service vulnerability that allows remote attackers knowing a registered devic… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144617) |
 | **[CVE-2026-144623](https://cveprofessor.com/cve/CVE-2026-144623)** | `8.2` | 🟠 HIGH | `2026-12-04` | Micronaut core HTTP client 4.10.24 through 4.10.37 and 5.0.1 through 5.3.0 contains a credential leak vulnerability that re-add… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144623) |
 | **[CVE-2026-144684](https://cveprofessor.com/cve/CVE-2026-144684)** | `8.2` | 🟠 HIGH | `2026-12-04` | postcss-selector-parser before 6.1.6 and 7.x before 7.1.8 contains a denial of service vulnerability that allows remote attacke… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144684) |
-| **[CVE-2026-144674](https://cveprofessor.com/cve/CVE-2026-144674)** | `8.1` | 🟠 HIGH | `2026-12-04` | UVdesk core-framework through 1.1.7 contains a missing authorization vulnerability in EmailSettingsXHR::updateSettingsXHR that… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144674) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
