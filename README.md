@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-05 18:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-05 23:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -45,7 +45,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-81216](https://cveprofessor.com/cve/CVE-2026-81216)** | `8.6` | 🟠 HIGH | `2026-12-05` | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Credentials vulnerabi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-81216) |
 | **[CVE-2026-138459](https://cveprofessor.com/cve/CVE-2026-138459)** | `8.6` | 🟠 HIGH | `2026-12-05` | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Everest Forms Everest Forms eve… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138459) |
 | **[CVE-2026-145556](https://cveprofessor.com/cve/CVE-2026-145556)** | `8.6` | 🟠 HIGH | `2026-12-05` | SiYuan before 3.9.0-alpha.14 contains a stored cross-site scripting vulnerability in the Inbox dock that allows attackers to in… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145556) |
-| **[CVE-2026-145571](https://cveprofessor.com/cve/CVE-2026-145571)** | `8.3` | 🟠 HIGH | `2026-12-05` | Mesop before 1.3.5 contains a class-level attribute pollution vulnerability in _recursive_update_dataclass_from_json_obj() that… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145571) |
+| **[CVE-2026-143443](https://cveprofessor.com/cve/CVE-2026-143443)** | `8.4` | 🟠 HIGH | `2026-12-05` | In the Linux kernel, the following vulnerability has been resolved: dmaengine: ste_dma40: Fix logical channel bounds check d40_… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-143443) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
