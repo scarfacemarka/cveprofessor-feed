@@ -2,11 +2,12 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-05 06:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-05 08:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | **[CVE-2026-144497](https://cveprofessor.com/cve/CVE-2026-144497)** | `7.5` | 🟠 HIGH | `2026-12-05` | Chaptarr before 0.9.999 contains an authentication bypass vulnerability that allows remote attackers to access the UI by exploi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144497) |
+| **[CVE-2026-144912](https://cveprofessor.com/cve/CVE-2026-144912)** | `7.3` | 🟠 HIGH | `2026-12-05` | A vulnerability was detected in SourceCodester Online Clothing Store 1.0. This vulnerability affects unknown code of the file c… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144912) |
 | **[CVE-2026-139934](https://cveprofessor.com/cve/CVE-2026-139934)** | `9.8` | 🚨 KEV | `2026-12-04` | Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-139934) |
 | **[CVE-2026-133300](https://cveprofessor.com/cve/CVE-2026-133300)** | `10.0` | 🔴 CRITICAL | `2026-12-04` | Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network. | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-133300) |
 | **[CVE-2026-130609](https://cveprofessor.com/cve/CVE-2026-130609)** | `10.0` | 🔴 CRITICAL | `2026-12-04` | Deserialization of untrusted data vulnerability in DİA Yazılım Sanayi ve Ticaret A.Ş. DİA ERP allows Cross Frame Scripting (XFS… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-130609) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-144579](https://cveprofessor.com/cve/CVE-2026-144579)** | `9.2` | 🟠 HIGH | `2026-12-04` | curl_cffi 0.15.0 through 0.17.0 contains a server-side request forgery protection bypass in allow_redirects='safe' mode because… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144579) |
 | **[CVE-2026-144598](https://cveprofessor.com/cve/CVE-2026-144598)** | `9.2` | 🟠 HIGH | `2026-12-04` | Homebox 0.22.0-rc.2 through 0.27.1 contains an authentication bypass vulnerability in UserService.LoginOIDC that allows attacke… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144598) |
 | **[CVE-2026-145153](https://cveprofessor.com/cve/CVE-2026-145153)** | `9.2` | 🟠 HIGH | `2026-12-04` | LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedd… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145153) |
-| **[CVE-2026-144956](https://cveprofessor.com/cve/CVE-2026-144956)** | `9.1` | 🟠 HIGH | `2026-12-04` | Hoverfly before 1.12.17 contains an improper certificate validation vulnerability in GetHttpClient in core/http.go that disable… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144956) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
