@@ -2,10 +2,13 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-06 22:11 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-07 00:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **[CVE-2026-145767](https://cveprofessor.com/cve/CVE-2026-145767)** | `10.0` | 🔴 CRITICAL | `2026-12-07` | A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. S… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145767) |
+| **[CVE-2026-145768](https://cveprofessor.com/cve/CVE-2026-145768)** | `10.0` | 🔴 CRITICAL | `2026-12-07` | A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFW… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145768) |
+| **[CVE-2026-144700](https://cveprofessor.com/cve/CVE-2026-144700)** | `8.3` | 🟠 HIGH | `2026-12-07` | In affected versions of Octopus Server, insufficient validation of login usernames when Active Directory authentication is enab… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144700) |
 | **[CVE-2026-145650](https://cveprofessor.com/cve/CVE-2026-145650)** | `10.0` | 🔴 CRITICAL | `2026-12-06` | pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outsi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145650) |
 | **[CVE-2026-145672](https://cveprofessor.com/cve/CVE-2026-145672)** | `10.0` | 🔴 CRITICAL | `2026-12-06` | BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthe… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145672) |
 | **[CVE-2026-145659](https://cveprofessor.com/cve/CVE-2026-145659)** | `9.8` | 🔴 CRITICAL | `2026-12-06` | ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate'… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145659) |
@@ -43,9 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-145609](https://cveprofessor.com/cve/CVE-2026-145609)** | `8.3` | 🟠 HIGH | `2026-12-06` | MONAI before 1.6.2 contains an unsafe class loading vulnerability in nnunet_bundle.py that allows attackers to invoke arbitrary… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145609) |
 | **[CVE-2026-145671](https://cveprofessor.com/cve/CVE-2026-145671)** | `8.3` | 🟠 HIGH | `2026-12-06` | BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an incomplete proxy request-b… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145671) |
 | **[CVE-2026-145801](https://cveprofessor.com/cve/CVE-2026-145801)** | `8.2` | 🟠 HIGH | `2026-12-06` | gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 contains an integer underflow vulnerability in lib/gensio_mux.c that allows… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145801) |
-| **[CVE-2026-145821](https://cveprofessor.com/cve/CVE-2026-145821)** | `8.2` | 🟠 HIGH | `2026-12-06` | Sim before 0.9.65 contains a path traversal vulnerability that allows unauthenticated attackers to read private Azure Blob file… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145821) |
-| **[CVE-2026-145669](https://cveprofessor.com/cve/CVE-2026-145669)** | `8.1` | 🟠 HIGH | `2026-12-06` | JeecgBoot before 3.9.6 contains a missing authorization vulnerability in OnlineBaseExtAPIController that allows low-privileged… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145669) |
-| **[CVE-2026-145578](https://cveprofessor.com/cve/CVE-2026-145578)** | `8.0` | 🟠 HIGH | `2026-12-06` | Dockhand from 1.0.18 before 1.0.50 contains a command injection vulnerability that allows non-administrator users to execute sh… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145578) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
