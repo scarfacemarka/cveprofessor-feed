@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-08 13:31 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-08 15:50 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -14,6 +14,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-129561](https://cveprofessor.com/cve/CVE-2026-129561)** | `10.0` | 🔴 CRITICAL | `2026-12-08` | SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-5… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-129561) |
 | **[CVE-2026-120164](https://cveprofessor.com/cve/CVE-2026-120164)** | `10.0` | 🔴 CRITICAL | `2026-12-08` | SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthentic… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-120164) |
 | **[CVE-2026-146998](https://cveprofessor.com/cve/CVE-2026-146998)** | `10.0` | 🔴 CRITICAL | `2026-12-08` | MISP delegates JSON encoding to the simdjson_plus PHP extension (version 1.0.0) when it is installed. That extension's encoder… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146998) |
+| **[CVE-2026-126124](https://cveprofessor.com/cve/CVE-2026-126124)** | `10.0` | 🔴 CRITICAL | `2026-12-08` | Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-126124) |
 | **[CVE-2026-146728](https://cveprofessor.com/cve/CVE-2026-146728)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the compo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146728) |
 | **[CVE-2026-146730](https://cveprofessor.com/cve/CVE-2026-146730)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146730) |
 | **[CVE-2026-146729](https://cveprofessor.com/cve/CVE-2026-146729)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146729) |
@@ -44,8 +45,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-143944](https://cveprofessor.com/cve/CVE-2026-143944)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update pa… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-143944) |
 | **[CVE-2026-137830](https://cveprofessor.com/cve/CVE-2026-137830)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenti… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-137830) |
 | **[CVE-2026-121879](https://cveprofessor.com/cve/CVE-2026-121879)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | A vulnerability has been identified in SICAM FCM Configurator (All versions). Directory Path Traversal that allows an attacker… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-121879) |
-| **[CVE-2026-120166](https://cveprofessor.com/cve/CVE-2026-120166)** | `9.6` | 🔴 CRITICAL | `2026-12-08` | The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted Op… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-120166) |
-| **[CVE-2026-129567](https://cveprofessor.com/cve/CVE-2026-129567)** | `9.6` | 🔴 CRITICAL | `2026-12-08` | SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-5… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-129567) |
+| **[CVE-2026-24224](https://cveprofessor.com/cve/CVE-2026-24224)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | NVIDIA CUDA-Quantum contains a vulnerability where an attacker could cause an OS command injection. A successful exploit of thi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-24224) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
