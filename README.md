@@ -2,10 +2,14 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-07 23:22 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-08 01:40 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **[CVE-2026-146728](https://cveprofessor.com/cve/CVE-2026-146728)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | A security flaw has been discovered in D-Link DCS-931L 1.12.02/1.12.03. This impacts the function setSystemNetwork of the compo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146728) |
+| **[CVE-2026-144465](https://cveprofessor.com/cve/CVE-2026-144465)** | `8.7` | 🟠 HIGH | `2026-12-08` | Payload 3.0.0 before 3.89.0 and 4.0.0-canary.0 before 4.0.0-canary.29 contains a missing authorization vulnerability in the int… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144465) |
+| **[CVE-2026-146836](https://cveprofessor.com/cve/CVE-2026-146836)** | `7.8` | 🟠 HIGH | `2026-12-08` | GitKraken Desktop before 12.7.1 contains a code execution vulnerability that allows attackers to run commands by setting core.f… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146836) |
+| **[CVE-2026-146692](https://cveprofessor.com/cve/CVE-2026-146692)** | `7.3` | 🟠 HIGH | `2026-12-08` | A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.2. This impacts the function list_tasks of the file packages/db… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146692) |
 | **[CVE-2026-145693](https://cveprofessor.com/cve/CVE-2026-145693)** | `9.3` | 🚨 KEV | `2026-12-07` | Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on t… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145693) |
 | **[CVE-2026-145767](https://cveprofessor.com/cve/CVE-2026-145767)** | `10.0` | 🔴 CRITICAL | `2026-12-07` | A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formAccept. S… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145767) |
 | **[CVE-2026-145768](https://cveprofessor.com/cve/CVE-2026-145768)** | `10.0` | 🔴 CRITICAL | `2026-12-07` | A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/formAutoFW… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145768) |
@@ -42,10 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-96781](https://cveprofessor.com/cve/CVE-2026-96781)** | `9.4` | 🔴 CRITICAL | `2026-12-07` | MaxKey is a single sign-on and identity and access management (IAM) product that supports standard protocols such as OAuth 2.x,… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-96781) |
 | **[CVE-2026-103639](https://cveprofessor.com/cve/CVE-2026-103639)** | `9.3` | 🔴 CRITICAL | `2026-12-07` | Improper input validation vulnerability in Genians Genian ZTNA V6.0 allows Authentication Bypass and Privilege Escalation. This… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-103639) |
 | **[CVE-2026-141995](https://cveprofessor.com/cve/CVE-2026-141995)** | `9.3` | 🔴 CRITICAL | `2026-12-07` | This vulnerability exists in the eSSL eTimeTrackLite due to insufficient validation and sanitization of user supplied input in… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-141995) |
-| **[CVE-2026-136379](https://cveprofessor.com/cve/CVE-2026-136379)** | `9.3` | 🔴 CRITICAL | `2026-12-07` | Joomla Extension - joomboost.com - Unauthenticated SQL injection in JoomMap extension 1.0.0-6.0.1 - SEF URL segments and the lo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-136379) |
-| **[CVE-2026-146430](https://cveprofessor.com/cve/CVE-2026-146430)** | `9.2` | 🔴 CRITICAL | `2026-12-07` | The CapturePrivate resource in website/web/genericapi.py handles POST requests to make a capture private and return an access s… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146430) |
-| **[CVE-2026-146610](https://cveprofessor.com/cve/CVE-2026-146610)** | `9.2` | 🔴 CRITICAL | `2026-12-07` | DooTask 0.25.39 through 1.11.0 contains a session token forgery vulnerability that allows attackers to impersonate users becaus… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146610) |
-| **[CVE-2026-146751](https://cveprofessor.com/cve/CVE-2026-146751)** | `9.2` | 🔴 CRITICAL | `2026-12-07` | GuppY before 6.00.23 contains an authentication bypass vulnerability in isAdmin() in inc/func_boxes.php that compares visitor p… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146751) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
