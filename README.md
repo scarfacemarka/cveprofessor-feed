@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-08 11:22 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-08 13:31 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -41,11 +41,11 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-114771](https://cveprofessor.com/cve/CVE-2026-114771)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | Authentication Bypass Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder. This issue affects Hitachi A… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-114771) |
 | **[CVE-2026-113473](https://cveprofessor.com/cve/CVE-2026-113473)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | An SQL injection in the session-token validation of the websocket control back ends allows an unauthenticated remote attacker t… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-113473) |
 | **[CVE-2026-113479](https://cveprofessor.com/cve/CVE-2026-113479)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | The API compares an authentication hash using the loose equality operator instead of a strict, constant-time comparison. If the… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-113479) |
+| **[CVE-2026-143944](https://cveprofessor.com/cve/CVE-2026-143944)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update pa… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-143944) |
+| **[CVE-2026-137830](https://cveprofessor.com/cve/CVE-2026-137830)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | HEOS (AIOS-6) firmware before 3.139.175 exposes a firmware update interface that does not require authentication. An unauthenti… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-137830) |
+| **[CVE-2026-121879](https://cveprofessor.com/cve/CVE-2026-121879)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | A vulnerability has been identified in SICAM FCM Configurator (All versions). Directory Path Traversal that allows an attacker… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-121879) |
 | **[CVE-2026-120166](https://cveprofessor.com/cve/CVE-2026-120166)** | `9.6` | 🔴 CRITICAL | `2026-12-08` | The SAP Cloud SDK for JavaScript OpenAPI Generator contains a code injection vulnerability when processing specially crafted Op… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-120166) |
 | **[CVE-2026-129567](https://cveprofessor.com/cve/CVE-2026-129567)** | `9.6` | 🔴 CRITICAL | `2026-12-08` | SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-5… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-129567) |
-| **[CVE-2026-107475](https://cveprofessor.com/cve/CVE-2026-107475)** | `9.6` | 🔴 CRITICAL | `2026-12-08` | URL Redirection to Untrusted Site Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management 2 - Mana… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-107475) |
-| **[CVE-2026-114766](https://cveprofessor.com/cve/CVE-2026-114766)** | `9.6` | 🔴 CRITICAL | `2026-12-08` | Out-of-bounds Read Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder. This issue affects Hitachi Adva… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-114766) |
-| **[CVE-2026-129568](https://cveprofessor.com/cve/CVE-2026-129568)** | `9.4` | 🔴 CRITICAL | `2026-12-08` | Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Mana… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-129568) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
