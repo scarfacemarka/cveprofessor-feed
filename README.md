@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-08 20:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-08 22:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -41,11 +41,11 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-59737](https://cveprofessor.com/cve/CVE-2026-59737)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | Coolify is an open-source and self-hostable tool for managing servers, applications, and databases. From 4.0.0-beta.436 until 4… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-59737) |
 | **[CVE-2026-141501](https://cveprofessor.com/cve/CVE-2026-141501)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | Adobe Experience Manager is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could r… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-141501) |
 | **[CVE-2026-79765](https://cveprofessor.com/cve/CVE-2026-79765)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | Termix is a web-based server management platform with SSH, RDP, and VNC connectivity. From 1.7.0 until 2.5.1, ssh/tunnel/connec… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-79765) |
-| **[CVE-2026-146462](https://cveprofessor.com/cve/CVE-2026-146462)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote a… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146462) |
-| **[CVE-2026-129562](https://cveprofessor.com/cve/CVE-2026-129562)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Mana… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-129562) |
-| **[CVE-2026-129563](https://cveprofessor.com/cve/CVE-2026-129563)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 11-… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-129563) |
-| **[CVE-2026-129564](https://cveprofessor.com/cve/CVE-2026-129564)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-129564) |
-| **[CVE-2026-129566](https://cveprofessor.com/cve/CVE-2026-129566)** | `9.8` | 🔴 CRITICAL | `2026-12-08` | SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-5… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-129566) |
+| **[CVE-2026-136807](https://cveprofessor.com/cve/CVE-2026-136807)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | The filter string input in the Floodlight (FL) RPCs for querying recorded packets directly on a recording device is not handled… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-136807) |
+| **[CVE-2026-147356](https://cveprofessor.com/cve/CVE-2026-147356)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the com… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-147356) |
+| **[CVE-2026-147357](https://cveprofessor.com/cve/CVE-2026-147357)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /gofor… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-147357) |
+| **[CVE-2026-147358](https://cveprofessor.com/cve/CVE-2026-147358)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | A security vulnerability has been detected in Edimax BR-6478AC 1.23. This issue affects the function formiNICbasic of the file… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-147358) |
+| **[CVE-2026-147359](https://cveprofessor.com/cve/CVE-2026-147359)** | `9.9` | 🔴 CRITICAL | `2026-12-08` | A vulnerability was detected in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/form… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-147359) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
