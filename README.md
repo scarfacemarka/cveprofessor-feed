@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-09 06:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-09 09:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
