@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-10 22:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-11 00:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -32,6 +32,8 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-126961](https://cveprofessor.com/cve/CVE-2026-126961)** | `9.8` | 🔴 CRITICAL | `2026-12-10` | Devman OpenCart Google Marketing Tools Extension product_id_key Deserialization of Untrusted Data Remote Code Execution Vulnera… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-126961) |
 | **[CVE-2026-149771](https://cveprofessor.com/cve/CVE-2026-149771)** | `9.8` | 🔴 CRITICAL | `2026-12-10` | An authentication bypass vulnerability exists in the bundled Hawtio management console of OpenNMS Meridian and Horizon. The vul… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-149771) |
 | **[CVE-2026-100284](https://cveprofessor.com/cve/CVE-2026-100284)** | `9.8` | 🔴 CRITICAL | `2026-12-10` | Multiple OS command injection vulnerabilities in the SNMP management CGI (/cgi-bin/snmp_mgr.cgi) of Western Digital My Cloud OS… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-100284) |
+| **[CVE-2026-149920](https://cveprofessor.com/cve/CVE-2026-149920)** | `9.8` | 🔴 CRITICAL | `2026-12-10` | If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update immediately. If you ca… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-149920) |
+| **[CVE-2026-96779](https://cveprofessor.com/cve/CVE-2026-96779)** | `9.8` | 🔴 CRITICAL | `2026-12-10` | NewClaw is a local-first cognitive assistant with persistent semantic memory, native tool calling, provider fallback, and a web… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-96779) |
 | **[CVE-2026-144879](https://cveprofessor.com/cve/CVE-2026-144879)** | `9.6` | 🔴 CRITICAL | `2026-12-10` | A critical Remote Code Execution (RCE) vulnerability was identified in the server-side template rendering mechanism used by the… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144879) |
 | **[CVE-2026-149431](https://cveprofessor.com/cve/CVE-2026-149431)** | `9.6` | 🔴 CRITICAL | `2026-12-10` | SiYuan before 3.9.0 contains a code execution vulnerability that allows web-based attackers to run JavaScript by forging clipbo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-149431) |
 | **[CVE-2026-149437](https://cveprofessor.com/cve/CVE-2026-149437)** | `9.6` | 🔴 CRITICAL | `2026-12-10` | SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unen… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-149437) |
@@ -44,8 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-141110](https://cveprofessor.com/cve/CVE-2026-141110)** | `9.4` | 🔴 CRITICAL | `2026-12-10` | Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43. | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-141110) |
 | **[CVE-2026-141122](https://cveprofessor.com/cve/CVE-2026-141122)** | `9.4` | 🔴 CRITICAL | `2026-12-10` | Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36. | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-141122) |
 | **[CVE-2026-141123](https://cveprofessor.com/cve/CVE-2026-141123)** | `9.4` | 🔴 CRITICAL | `2026-12-10` | Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36. | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-141123) |
-| **[CVE-2026-94182](https://cveprofessor.com/cve/CVE-2026-94182)** | `9.3` | 🔴 CRITICAL | `2026-12-10` | A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-94182) |
-| **[CVE-2026-141960](https://cveprofessor.com/cve/CVE-2026-141960)** | `9.3` | 🔴 CRITICAL | `2026-12-10` | Joomla Extension - extensionsforjoomla.com - Unauthenticated SQL injection in rating filters in VikAppointments extension 1.0.0… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-141960) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
