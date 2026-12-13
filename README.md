@@ -2,13 +2,14 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-13 04:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-13 07:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | **[CVE-2026-150454](https://cveprofessor.com/cve/CVE-2026-150454)** | `10.0` | 🔴 CRITICAL | `2026-12-13` | A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_Pr… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150454) |
 | **[CVE-2026-150458](https://cveprofessor.com/cve/CVE-2026-150458)** | `10.0` | 🔴 CRITICAL | `2026-12-13` | A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/bla… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150458) |
 | **[CVE-2026-150457](https://cveprofessor.com/cve/CVE-2026-150457)** | `9.3` | 🔴 CRITICAL | `2026-12-13` | A vulnerability was identified in BlackVue DR590X-2CH 1.010. This issue affects some unknown processing of the file /mnt/nand/S… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150457) |
+| **[CVE-2026-111176](https://cveprofessor.com/cve/CVE-2026-111176)** | `8.1` | 🟠 HIGH | `2026-12-13` | The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV container for a CLOCK_DESCRIPTION management T… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-111176) |
 | **[CVE-2026-150761](https://cveprofessor.com/cve/CVE-2026-150761)** | `7.6` | 🟠 HIGH | `2026-12-13` | SpeexDSP through 1.2.1 contains an integer overflow vulnerability in update_filter() in libspeexdsp/resample.c that allows atta… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150761) |
 | **[CVE-2026-150763](https://cveprofessor.com/cve/CVE-2026-150763)** | `7.1` | 🟠 HIGH | `2026-12-13` | ntfy before 2.38.2 contains an incorrect authorization vulnerability in otherAccessCount() that allows authenticated users to r… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150763) |
 | **[CVE-2026-150765](https://cveprofessor.com/cve/CVE-2026-150765)** | `7.1` | 🟠 HIGH | `2026-12-13` | changedetection.io before 0.71.3 contains a permissive cross-origin resource sharing vulnerability that allows malicious websit… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150765) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-148733](https://cveprofessor.com/cve/CVE-2026-148733)** | `8.8` | 🟠 HIGH | `2026-12-12` | Cross-Site Request Forgery (CSRF) vulnerability in WebAppick Discount Rules for WooCommerce – Disco   Dynamic Pricing, Conditio… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-148733) |
 | **[CVE-2026-148820](https://cveprofessor.com/cve/CVE-2026-148820)** | `8.8` | 🟠 HIGH | `2026-12-12` | Cross-Site Request Forgery (CSRF) vulnerability in Extend Themes Kubio AI Page Builder kubio allows Cross Site Request Forgery.… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-148820) |
 | **[CVE-2026-150669](https://cveprofessor.com/cve/CVE-2026-150669)** | `8.8` | 🟠 HIGH | `2026-12-12` | Nezha Dashboard from 2.1.0 before 2.6.0 contains an incorrect authorization vulnerability in createCron and updateCron that all… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150669) |
-| **[CVE-2026-148730](https://cveprofessor.com/cve/CVE-2026-148730)** | `8.8` | 🟠 HIGH | `2026-12-12` | Cross-Site Request Forgery (CSRF) vulnerability in John-Michael L'Allier Create mediavine-create allows Cross Site Request Forg… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-148730) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
