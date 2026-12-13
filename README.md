@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-13 20:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-13 22:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -44,8 +44,8 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-150719](https://cveprofessor.com/cve/CVE-2026-150719)** | `7.3` | 🟠 HIGH | `2026-12-13` | A security vulnerability has been detected in chenfan0 fideo-live-record 1.1.0/2.0.0/2.1.0. This impacts the function startFrpc… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150719) |
 | **[CVE-2026-150720](https://cveprofessor.com/cve/CVE-2026-150720)** | `7.3` | 🟠 HIGH | `2026-12-13` | A vulnerability was detected in BlueBubblesApp bluebubbles-server 1.9.9. Affected is an unknown function of the component HTTP… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150720) |
 | **[CVE-2026-150741](https://cveprofessor.com/cve/CVE-2026-150741)** | `7.3` | 🟠 HIGH | `2026-12-13` | A vulnerability was determined in tinybirdco mcp-tinybird 1.0.0/1.0.1/1.0.2/1.0.3. This affects the function main of the file s… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150741) |
+| **[CVE-2026-150767](https://cveprofessor.com/cve/CVE-2026-150767)** | `7.3` | 🟠 HIGH | `2026-12-13` | A vulnerability was found in C4illin ConvertX up to 0.20.0. This vulnerability affects unknown code of the file src/services/us… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150767) |
 | **[CVE-2026-150763](https://cveprofessor.com/cve/CVE-2026-150763)** | `7.1` | 🟠 HIGH | `2026-12-13` | ntfy before 2.38.2 contains an incorrect authorization vulnerability in otherAccessCount() that allows authenticated users to r… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150763) |
-| **[CVE-2026-150765](https://cveprofessor.com/cve/CVE-2026-150765)** | `7.1` | 🟠 HIGH | `2026-12-13` | changedetection.io before 0.71.3 contains a permissive cross-origin resource sharing vulnerability that allows malicious websit… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150765) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
