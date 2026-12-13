@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-13 10:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-13 12:50 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -21,7 +21,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-148819](https://cveprofessor.com/cve/CVE-2026-148819)** | `8.8` | 🟠 HIGH | `2026-12-13` | Cross-Site Request Forgery (CSRF) vulnerability in DePay AG Web3 Cryptocurrency Payments by DePay for WooCommerce depay-payment… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-148819) |
 | **[CVE-2026-111176](https://cveprofessor.com/cve/CVE-2026-111176)** | `8.1` | 🟠 HIGH | `2026-12-13` | The PTP stack's tlv_mgmt_pre_send() in subsys/net/lib/ptp/tlv.c recovers the TLV container for a CLOCK_DESCRIPTION management T… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-111176) |
 | **[CVE-2026-150761](https://cveprofessor.com/cve/CVE-2026-150761)** | `7.6` | 🟠 HIGH | `2026-12-13` | SpeexDSP through 1.2.1 contains an integer overflow vulnerability in update_filter() in libspeexdsp/resample.c that allows atta… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150761) |
-| **[CVE-2026-150634](https://cveprofessor.com/cve/CVE-2026-150634)** | `7.3` | 🟠 HIGH | `2026-12-13` | A vulnerability was determined in ngzxing IntellectKindergarten_Managamenet_System up to e01c2d383d08e78a4b96a923d6e7952f168292… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150634) |
 | **[CVE-2026-150763](https://cveprofessor.com/cve/CVE-2026-150763)** | `7.1` | 🟠 HIGH | `2026-12-13` | ntfy before 2.38.2 contains an incorrect authorization vulnerability in otherAccessCount() that allows authenticated users to r… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150763) |
 | **[CVE-2026-150765](https://cveprofessor.com/cve/CVE-2026-150765)** | `7.1` | 🟠 HIGH | `2026-12-13` | changedetection.io before 0.71.3 contains a permissive cross-origin resource sharing vulnerability that allows malicious websit… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150765) |
 | **[CVE-2026-136086](https://cveprofessor.com/cve/CVE-2026-136086)** | `7.1` | 🟠 HIGH | `2026-12-13` | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. WpEvently… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-136086) |
@@ -46,6 +45,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-150703](https://cveprofessor.com/cve/CVE-2026-150703)** | `9.9` | 🔴 CRITICAL | `2026-12-12` | The Postiz support bot serves the Postiz community server on Discord. Its administrator commands, its web configuration panel a… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150703) |
 | **[CVE-2026-130877](https://cveprofessor.com/cve/CVE-2026-130877)** | `9.9` | 🔴 CRITICAL | `2026-12-12` | A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissio… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-130877) |
 | **[CVE-2025-8387](https://cveprofessor.com/cve/CVE-2025-8387)** | `9.8` | 🔴 CRITICAL | `2026-12-12` | The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2025-8387) |
+| **[CVE-2026-150649](https://cveprofessor.com/cve/CVE-2026-150649)** | `9.8` | 🔴 CRITICAL | `2026-12-12` | Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150649) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
