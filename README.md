@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-14 16:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-14 18:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -24,6 +24,9 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-145515](https://cveprofessor.com/cve/CVE-2026-145515)** | `9.2` | 🔴 CRITICAL | `2026-12-14` | Joomla Extension - fabrikar.com - Privilege escalation via Juser plugin in Fabrik 1.0.0-4.7.9 - The Juser form plugin did not p… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145515) |
 | **[CVE-2026-144899](https://cveprofessor.com/cve/CVE-2026-144899)** | `9.2` | 🔴 CRITICAL | `2026-12-14` | Exposure of sensitive information in the log files of the NACEX module for PrestaShop. The module stores NACEX service login cr… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144899) |
 | **[CVE-2026-145514](https://cveprofessor.com/cve/CVE-2026-145514)** | `9.2` | 🔴 CRITICAL | `2026-12-14` | Joomla Extension - fabrikar.com - Unauthenticated SQL injection in form and list processing in Fabrik 1.0.0-4.7.9, 5.0.0-5.5.0… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145514) |
+| **[CVE-2026-147453](https://cveprofessor.com/cve/CVE-2026-147453)** | `9.2` | 🔴 CRITICAL | `2026-12-14` | In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the Facelets `c:set`… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-147453) |
+| **[CVE-2026-115487](https://cveprofessor.com/cve/CVE-2026-115487)** | `9.1` | 🔴 CRITICAL | `2026-12-14` | Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauth… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-115487) |
+| **[CVE-2026-133833](https://cveprofessor.com/cve/CVE-2026-133833)** | `9.1` | 🔴 CRITICAL | `2026-12-14` | In Progress ShareFile Storage Zones Controller v6.0.0 through v6.0.3, insufficient verification of the authenticity of WOPI acc… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-133833) |
 | **[CVE-2026-142142](https://cveprofessor.com/cve/CVE-2026-142142)** | `9.0` | 🔴 CRITICAL | `2026-12-14` | Joomla Extension - fabrikar.com - Remote code execution via user placeholders in evaluated templates in Fabrik 1.0.0-4.7.9, 5.0… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-142142) |
 | **[CVE-2026-151108](https://cveprofessor.com/cve/CVE-2026-151108)** | `8.8` | 🟠 HIGH | `2026-12-14` | A vulnerability was found in MSI Gaming App 6.2.0.98. The affected element is an unknown function in the library WinRing0x64.sy… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151108) |
 | **[CVE-2026-125944](https://cveprofessor.com/cve/CVE-2026-125944)** | `8.8` | 🟠 HIGH | `2026-12-14` | In Valkey before 7.2.17, 8.0.x before 8.0.14, 8.1.x before 8.1.13, 9.0.x before 9.0.9, 9.1.x before 9.1.5 and 9.2.x before 9.2.… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-125944) |
@@ -43,9 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-151509](https://cveprofessor.com/cve/CVE-2026-151509)** | `8.7` | 🟠 HIGH | `2026-12-14` | NocoDB before 2026.10.2 contains an information disclosure vulnerability in the shared view link-record picker that lets unauth… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151509) |
 | **[CVE-2026-151515](https://cveprofessor.com/cve/CVE-2026-151515)** | `8.7` | 🟠 HIGH | `2026-12-14` | Axios 0.28.0 before 0.35.0 and 1.0.0 before 1.21.0 contains a denial of service vulnerability in formDataToJSON that lets attac… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151515) |
 | **[CVE-2026-151516](https://cveprofessor.com/cve/CVE-2026-151516)** | `8.7` | 🟠 HIGH | `2026-12-14` | Axios 0.27.0 before 0.35.0 and 1.0.0 before 1.21.0 contains an uncontrolled resource consumption vulnerability in the default t… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151516) |
-| **[CVE-2026-151517](https://cveprofessor.com/cve/CVE-2026-151517)** | `8.7` | 🟠 HIGH | `2026-12-14` | Axios from 1.0.0 before 1.21.0 contains an event-loop starvation vulnerability in the Node.js HTTP adapter that allows maliciou… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151517) |
-| **[CVE-2026-151522](https://cveprofessor.com/cve/CVE-2026-151522)** | `8.7` | 🟠 HIGH | `2026-12-14` | Axios 0.20.0 before 0.35.0 and 1.0.0 before 1.21.0 contains an uncontrolled recursion vulnerability in utils.merge(), which dee… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151522) |
-| **[CVE-2026-151534](https://cveprofessor.com/cve/CVE-2026-151534)** | `8.7` | 🟠 HIGH | `2026-12-14` | web-token jwt-framework and jwt-library before 4.2.9, jwt-core, jwt-signature-algorithm-rsa and jwt-encryption-algorithm-rsa th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151534) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
