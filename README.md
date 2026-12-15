@@ -2,10 +2,11 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-14 23:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-15 02:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **[CVE-2026-138572](https://cveprofessor.com/cve/CVE-2026-138572)** | `7.5` | 🟠 HIGH | `2026-12-15` | Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is missing for critical functionality,… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138572) |
 | **[CVE-2026-150795](https://cveprofessor.com/cve/CVE-2026-150795)** | `10.0` | 🔴 CRITICAL | `2026-12-14` | A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5204_B20210112/4.1.2cu.5268_B20221104. This affects an unknown function of… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150795) |
 | **[CVE-2026-151104](https://cveprofessor.com/cve/CVE-2026-151104)** | `10.0` | 🔴 CRITICAL | `2026-12-14` | A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /customer/bin… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151104) |
 | **[CVE-2026-151105](https://cveprofessor.com/cve/CVE-2026-151105)** | `10.0` | 🔴 CRITICAL | `2026-12-14` | A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the component… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151105) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-115487](https://cveprofessor.com/cve/CVE-2026-115487)** | `9.1` | 🔴 CRITICAL | `2026-12-14` | Missing authentication for critical function in Google MCP Toolbox (genai-toolbox) versions 0.26.0 through 1.14.0 allows unauth… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-115487) |
 | **[CVE-2026-133833](https://cveprofessor.com/cve/CVE-2026-133833)** | `9.1` | 🔴 CRITICAL | `2026-12-14` | In Progress ShareFile Storage Zones Controller v6.0.0 through v6.0.3, insufficient verification of the authenticity of WOPI acc… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-133833) |
 | **[CVE-2026-151682](https://cveprofessor.com/cve/CVE-2026-151682)** | `9.1` | 🔴 CRITICAL | `2026-12-14` | Source review identified potential custom-host authorization bypass in Automation Orchestrator Operator. A tenant-controlled in… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151682) |
-| **[CVE-2026-142142](https://cveprofessor.com/cve/CVE-2026-142142)** | `9.0` | 🔴 CRITICAL | `2026-12-14` | Joomla Extension - fabrikar.com - Remote code execution via user placeholders in evaluated templates in Fabrik 1.0.0-4.7.9, 5.0… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-142142) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
