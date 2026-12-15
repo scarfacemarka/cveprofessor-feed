@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-15 19:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-15 21:30 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -33,6 +33,8 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-151994](https://cveprofessor.com/cve/CVE-2026-151994)** | `9.8` | 🔴 CRITICAL | `2026-12-15` | A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affects some unknown processing of the fil… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151994) |
 | **[CVE-2026-133315](https://cveprofessor.com/cve/CVE-2026-133315)** | `9.8` | 🔴 CRITICAL | `2026-12-15` | NVIDIA Cosmos for Linux contains a vulnerability where an attacker could cause a deserialization of untrusted data. A successfu… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-133315) |
 | **[CVE-2026-112349](https://cveprofessor.com/cve/CVE-2026-112349)** | `9.8` | 🔴 CRITICAL | `2026-12-15` | Imperial College London WACC Reference Compiler, as deployed prior to the December 2026 sandboxing of emulated programs, runs u… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-112349) |
+| **[CVE-2026-143980](https://cveprofessor.com/cve/CVE-2026-143980)** | `9.8` | 🔴 CRITICAL | `2026-12-15` | MistServer before 3.13.1 contains a server-side request forgery vulnerability in the RTMP output handler that allows unauthenti… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-143980) |
+| **[CVE-2026-152803](https://cveprofessor.com/cve/CVE-2026-152803)** | `9.8` | 🔴 CRITICAL | `2026-12-15` | Improper verification of cryptographic signature in the API authorizer in Media Resource Manager before 1.0.4 might allow a rem… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-152803) |
 | **[CVE-2026-5421](https://cveprofessor.com/cve/CVE-2026-5421)** | `9.6` | 🔴 CRITICAL | `2026-12-15` | A SSRF vulnerability was identified in Nokia NPC SBI Service. The exploitation of the vulnerability could lead to remote code e… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-5421) |
 | **[CVE-2026-127227](https://cveprofessor.com/cve/CVE-2026-127227)** | `9.6` | 🔴 CRITICAL | `2026-12-15` | A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finish… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-127227) |
 | **[CVE-2026-152749](https://cveprofessor.com/cve/CVE-2026-152749)** | `9.6` | 🔴 CRITICAL | `2026-12-15` | Source review identified potential cross-tenant security-policy manipulation in Security Profiles Operator. Tenant-authored Raw… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-152749) |
@@ -44,8 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-75788](https://cveprofessor.com/cve/CVE-2026-75788)** | `9.3` | 🔴 CRITICAL | `2026-12-15` | A hardcoded shared secret and missing authentication checks in the chat API allow unauthenticated access to chat data and opera… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-75788) |
 | **[CVE-2026-138658](https://cveprofessor.com/cve/CVE-2026-138658)** | `9.3` | 🔴 CRITICAL | `2026-12-15` | The access-limit lookup in the web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 removes the trailing delimiter and the la… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138658) |
 | **[CVE-2026-138659](https://cveprofessor.com/cve/CVE-2026-138659)** | `9.3` | 🔴 CRITICAL | `2026-12-15` | The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 does not require authentication for the user-management forms, which… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138659) |
-| **[CVE-2026-152679](https://cveprofessor.com/cve/CVE-2026-152679)** | `9.3` | 🔴 CRITICAL | `2026-12-15` | XWiki Platform is a generic wiki platform. Three pages of WikiManager (JoinWiki, LeaveWiki and WikiActivityServiceCode) expose… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-152679) |
-| **[CVE-2026-152762](https://cveprofessor.com/cve/CVE-2026-152762)** | `9.3` | 🔴 CRITICAL | `2026-12-15` | XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter of the Children macro allows a guest u… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-152762) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
