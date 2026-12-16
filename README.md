@@ -2,13 +2,14 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-16 15:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-16 18:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | **[CVE-2026-153349](https://cveprofessor.com/cve/CVE-2026-153349)** | `10.0` | 🔴 CRITICAL | `2026-12-16` | A security vulnerability has been detected in Tenda AC6 15.03.05.16. Affected by this issue is some unknown functionality of th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-153349) |
 | **[CVE-2026-153405](https://cveprofessor.com/cve/CVE-2026-153405)** | `10.0` | 🔴 CRITICAL | `2026-12-16` | A vulnerability was determined in Tenda AC18 15.03.05.19. Affected is the function tpi_set_user_policy of the component netctrl… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-153405) |
 | **[CVE-2026-153406](https://cveprofessor.com/cve/CVE-2026-153406)** | `10.0` | 🔴 CRITICAL | `2026-12-16` | A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. Affected by this vulnerability is the function setPassw… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-153406) |
+| **[CVE-2026-131524](https://cveprofessor.com/cve/CVE-2026-131524)** | `10.0` | 🔴 CRITICAL | `2026-12-16` | A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Fire… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-131524) |
 | **[CVE-2026-150559](https://cveprofessor.com/cve/CVE-2026-150559)** | `9.9` | 🔴 CRITICAL | `2026-12-16` | Unrestricted Upload of File with Dangerous Type vulnerability in Pixar Labs Master Addons for Elementor master-addons allows Up… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150559) |
 | **[CVE-2026-145683](https://cveprofessor.com/cve/CVE-2026-145683)** | `9.9` | 🔴 CRITICAL | `2026-12-16` | In transaction and statement pooling mode, PgBouncer before 1.26.2 can release a server connection back to the pool while its c… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-145683) |
 | **[CVE-2026-135648](https://cveprofessor.com/cve/CVE-2026-135648)** | `9.8` | 🔴 CRITICAL | `2026-12-16` | The User Frontend – Membership, User Registration, User Profile, User Directory & Content Restriction with Frontend Post Submis… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-135648) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-153207](https://cveprofessor.com/cve/CVE-2026-153207)** | `9.6` | 🔴 CRITICAL | `2026-12-16` | Use after free in Tint in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to execute arbitrary co… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-153207) |
 | **[CVE-2026-153216](https://cveprofessor.com/cve/CVE-2026-153216)** | `9.6` | 🔴 CRITICAL | `2026-12-16` | Use after free in Web Authentication (Passkeys & Security Keys) in Google Chrome prior to 159.0.8154.107 allowed a remote attac… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-153216) |
 | **[CVE-2026-153220](https://cveprofessor.com/cve/CVE-2026-153220)** | `9.6` | 🔴 CRITICAL | `2026-12-16` | Use after free in TabStrip in Google Chrome prior to 159.0.8154.107 allowed a remote attacker leveraging social engineering to… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-153220) |
-| **[CVE-2026-153221](https://cveprofessor.com/cve/CVE-2026-153221)** | `9.6` | 🔴 CRITICAL | `2026-12-16` | Use after free in Translate in Google Chrome on on Android prior to 159.0.8154.107 allowed a remote attacker to potentially exe… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-153221) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
