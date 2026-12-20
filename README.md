@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-19 21:30 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-20 05:30 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -16,6 +16,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-146651](https://cveprofessor.com/cve/CVE-2026-146651)** | `7.4` | 🟠 HIGH | `2026-12-19` | LimeSurvey Community Edition versions 7.11.0 through 7.15.0 contain a stored cross-site scripting vulnerability in the survey l… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146651) |
 | **[CVE-2026-125962](https://cveprofessor.com/cve/CVE-2026-125962)** | `7.3` | 🟠 HIGH | `2026-12-19` | A flaw was found in the OAuth consent page of Red Hat Quay. Application names are rendered into a page that bootstraps AngularJ… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-125962) |
 | **[CVE-2026-125929](https://cveprofessor.com/cve/CVE-2026-125929)** | `7.3` | 🟠 HIGH | `2026-12-19` | A flaw was found in the upstream proxy of Red Hat Quay. When proxy cache is enabled, the proxy forwards the browsing user's coo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-125929) |
+| **[CVE-2026-155377](https://cveprofessor.com/cve/CVE-2026-155377)** | `7.3` | 🟠 HIGH | `2026-12-19` | A flaw existed in the linuxkm (wolfSSL Linux kernel module) km_pkcs1_sign() and km_pkcs1pad_sign() implementations that could r… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155377) |
 | **[CVE-2026-85470](https://cveprofessor.com/cve/CVE-2026-85470)** | `7.1` | 🟠 HIGH | `2026-12-19` | A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell xtrace (`set -x`), which causes sen… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-85470) |
 | **[CVE-2026-125928](https://cveprofessor.com/cve/CVE-2026-125928)** | `7.1` | 🟠 HIGH | `2026-12-19` | A flaw was found in the legacy v1 API of Red Hat Quay. Image identifiers supplied in a request body are resolved to a manifest… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-125928) |
 | **[CVE-2026-146868](https://cveprofessor.com/cve/CVE-2026-146868)** | `9.9` | 🚨 KEV | `2026-12-18` | An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146868) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-155139](https://cveprofessor.com/cve/CVE-2026-155139)** | `9.9` | 🔴 CRITICAL | `2026-12-17` | Source review identified potential node compromise through Kernel Module Management's BootModuleConfig resources. A tenant-supp… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155139) |
 | **[CVE-2026-125148](https://cveprofessor.com/cve/CVE-2026-125148)** | `9.8` | 🔴 CRITICAL | `2026-12-17` | Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network. | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-125148) |
 | **[CVE-2026-147536](https://cveprofessor.com/cve/CVE-2026-147536)** | `9.8` | 🔴 CRITICAL | `2026-12-17` | In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to re… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-147536) |
-| **[CVE-2026-123793](https://cveprofessor.com/cve/CVE-2026-123793)** | `9.8` | 🔴 CRITICAL | `2026-12-17` | An unauthenticated attacker can fully view and modify the device's network and Modbus configuration through unprotected web-bas… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-123793) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
