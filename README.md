@@ -2,10 +2,12 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-20 05:30 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-20 08:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **[CVE-2026-155981](https://cveprofessor.com/cve/CVE-2026-155981)** | `10.0` | 🔴 CRITICAL | `2026-12-20` | A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155981) |
+| **[CVE-2026-155980](https://cveprofessor.com/cve/CVE-2026-155980)** | `10.0` | 🔴 CRITICAL | `2026-12-20` | A vulnerability was determined in TRENDnet TEW-921DAP 2.13B02/2.18B03. Affected is the function handle_request of the file /www… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155980) |
 | **[CVE-2026-155441](https://cveprofessor.com/cve/CVE-2026-155441)** | `9.9` | 🔴 CRITICAL | `2026-12-19` | In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-c… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155441) |
 | **[CVE-2026-85462](https://cveprofessor.com/cve/CVE-2026-85462)** | `8.7` | 🟠 HIGH | `2026-12-19` | A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a Clus… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-85462) |
 | **[CVE-2026-85472](https://cveprofessor.com/cve/CVE-2026-85472)** | `8.6` | 🟠 HIGH | `2026-12-19` | A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate rea… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-85472) |
@@ -44,8 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-119541](https://cveprofessor.com/cve/CVE-2026-119541)** | `9.9` | 🔴 CRITICAL | `2026-12-17` | IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote authenticated attacker to execute arbitrary code due to improper… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-119541) |
 | **[CVE-2026-74910](https://cveprofessor.com/cve/CVE-2026-74910)** | `9.9` | 🔴 CRITICAL | `2026-12-17` | An unauthenticated remote code execution is possible in RackTables due to a combination of two weaknesses in the installer.  On… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-74910) |
 | **[CVE-2026-155139](https://cveprofessor.com/cve/CVE-2026-155139)** | `9.9` | 🔴 CRITICAL | `2026-12-17` | Source review identified potential node compromise through Kernel Module Management's BootModuleConfig resources. A tenant-supp… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155139) |
-| **[CVE-2026-125148](https://cveprofessor.com/cve/CVE-2026-125148)** | `9.8` | 🔴 CRITICAL | `2026-12-17` | Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network. | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-125148) |
-| **[CVE-2026-147536](https://cveprofessor.com/cve/CVE-2026-147536)** | `9.8` | 🔴 CRITICAL | `2026-12-17` | In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to re… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-147536) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
