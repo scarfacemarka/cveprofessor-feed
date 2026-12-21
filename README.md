@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-21 05:40 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-21 08:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -10,6 +10,9 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-156281](https://cveprofessor.com/cve/CVE-2026-156281)** | `10.0` | 🔴 CRITICAL | `2026-12-21` | A weakness has been identified in TOTOLINK CA3000X-PoE 9.4.0cu.905. This affects an unknown function of the file /usr/sbin/shtt… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156281) |
 | **[CVE-2026-156254](https://cveprofessor.com/cve/CVE-2026-156254)** | `9.4` | 🔴 CRITICAL | `2026-12-21` | A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the function ExecSysCommand of the component… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156254) |
 | **[CVE-2026-156255](https://cveprofessor.com/cve/CVE-2026-156255)** | `9.4` | 🔴 CRITICAL | `2026-12-21` | A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156255) |
+| **[CVE-2026-156339](https://cveprofessor.com/cve/CVE-2026-156339)** | `9.4` | 🔴 CRITICAL | `2026-12-21` | A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This impacts the function setIPv6LanCfg.set_DhcpSParam in… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156339) |
+| **[CVE-2026-156338](https://cveprofessor.com/cve/CVE-2026-156338)** | `9.4` | 🔴 CRITICAL | `2026-12-21` | A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function setPortForwardRules in the… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156338) |
+| **[CVE-2026-156347](https://cveprofessor.com/cve/CVE-2026-156347)** | `9.4` | 🔴 CRITICAL | `2026-12-21` | A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156347) |
 | **[CVE-2026-156441](https://cveprofessor.com/cve/CVE-2026-156441)** | `9.1` | 🔴 CRITICAL | `2026-12-21` | Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an accoun… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156441) |
 | **[CVE-2026-156442](https://cveprofessor.com/cve/CVE-2026-156442)** | `7.7` | 🟠 HIGH | `2026-12-21` | Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as expl… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156442) |
 | **[CVE-2026-155981](https://cveprofessor.com/cve/CVE-2026-155981)** | `10.0` | 🔴 CRITICAL | `2026-12-20` | A vulnerability was identified in TRENDnet TEW-921DAP up to 2.13B02. Affected by this vulnerability is the function download_pi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155981) |
@@ -43,9 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-156241](https://cveprofessor.com/cve/CVE-2026-156241)** | `9.4` | 🔴 CRITICAL | `2026-12-20` | A security flaw has been discovered in Linksys Velop LN1100 1.0.9.216616. This impacts the function BTRequestGetSmartConnectSta… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156241) |
 | **[CVE-2026-156240](https://cveprofessor.com/cve/CVE-2026-156240)** | `9.4` | 🔴 CRITICAL | `2026-12-20` | A vulnerability was identified in Linksys Velop LN1100 1.0.9.216616. This affects the function BTRequestStartSmartConnectClient… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156240) |
 | **[CVE-2026-156225](https://cveprofessor.com/cve/CVE-2026-156225)** | `9.3` | 🔴 CRITICAL | `2026-12-20` | A vulnerability was detected in Edimax BR-6208AC up to 1.03. Impacted is the function formPPPoESetup of the file /www/form/form… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156225) |
-| **[CVE-2026-156043](https://cveprofessor.com/cve/CVE-2026-156043)** | `9.3` | 🔴 CRITICAL | `2026-12-20` | AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle ar… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156043) |
-| **[CVE-2026-156044](https://cveprofessor.com/cve/CVE-2026-156044)** | `9.3` | 🔴 CRITICAL | `2026-12-20` | AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients relay forged socketLiveONCal… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156044) |
-| **[CVE-2026-156112](https://cveprofessor.com/cve/CVE-2026-156112)** | `9.3` | 🔴 CRITICAL | `2026-12-20` | ToolJet before 4.0.6-LTS contains a server-side request forgery denylist bypass in validateUrlForSSRF that allows attackers to… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156112) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
