@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-21 20:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-21 22:32 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -26,6 +26,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-156577](https://cveprofessor.com/cve/CVE-2026-156577)** | `9.8` | 🔴 CRITICAL | `2026-12-21` | Alerta 8.6.0 before 9.1.1 contains a missing authorization vulnerability in the permission decorator that lets unauthenticated… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156577) |
 | **[CVE-2026-155389](https://cveprofessor.com/cve/CVE-2026-155389)** | `9.8` | 🔴 CRITICAL | `2026-12-21` | Fireshare facilitates self-hosted media and link sharing. Prior to version 1.7.8, an unauthenticated LDAP Injection in app/serv… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155389) |
 | **[CVE-2026-155815](https://cveprofessor.com/cve/CVE-2026-155815)** | `9.8` | 🔴 CRITICAL | `2026-12-21` | mcp-python-interpreter versions 1.2.4 through 1.2.5 contain a missing authentication vulnerability in the streamable-http and s… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155815) |
+| **[CVE-2026-152738](https://cveprofessor.com/cve/CVE-2026-152738)** | `9.8` | 🔴 CRITICAL | `2026-12-21` | Argument injection in Sitejet Builder for cPanel before 4.15.6 allows remote attackers to execute arbitrary commands as the hos… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-152738) |
 | **[CVE-2026-156347](https://cveprofessor.com/cve/CVE-2026-156347)** | `9.6` | 🔴 CRITICAL | `2026-12-21` | A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156347) |
 | **[CVE-2026-156238](https://cveprofessor.com/cve/CVE-2026-156238)** | `9.6` | 🔴 CRITICAL | `2026-12-21` | A vulnerability was found in Linksys Velop LN1100 1.0.9.216616. The affected element is the function Ol_SetSmartConnectServer i… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156238) |
 | **[CVE-2026-156447](https://cveprofessor.com/cve/CVE-2026-156447)** | `9.6` | 🔴 CRITICAL | `2026-12-21` | The file transfer service of Yealink Devices does not enforce path scope restrictions. An actor with valid credentials may read… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156447) |
@@ -43,9 +44,8 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-156302](https://cveprofessor.com/cve/CVE-2026-156302)** | `9.3` | 🟠 HIGH | `2026-12-21` | Securo 0.15.0 before 0.19.0 contains a stored cross-site scripting vulnerability because _validate_file in attachment_service.p… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156302) |
 | **[CVE-2026-156488](https://cveprofessor.com/cve/CVE-2026-156488)** | `9.2` | 🔴 CRITICAL | `2026-12-21` | When an application logs a user-controlled mapping through the LogfireLoggingHandler of the Logfire Python SDK, as in logger.in… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156488) |
 | **[CVE-2026-156489](https://cveprofessor.com/cve/CVE-2026-156489)** | `9.2` | 🔴 CRITICAL | `2026-12-21` | When an application instrumented with logfire.instrument_mcp() from the Logfire Python SDK calls a tool of an MCP server, the n… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156489) |
+| **[CVE-2026-70625](https://cveprofessor.com/cve/CVE-2026-70625)** | `9.2` | 🔴 CRITICAL | `2026-12-21` | Teable self-hosted 1.7.0 through 1.10.0, including release build release.2026-12-19T13-35-10Z.4428, contains an insecure defaul… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-70625) |
 | **[CVE-2026-156441](https://cveprofessor.com/cve/CVE-2026-156441)** | `9.1` | 🔴 CRITICAL | `2026-12-21` | Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an accoun… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156441) |
-| **[CVE-2026-156239](https://cveprofessor.com/cve/CVE-2026-156239)** | `9.1` | 🔴 CRITICAL | `2026-12-21` | A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted element is the function BTRequestGetSmartConn… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156239) |
-| **[CVE-2026-156537](https://cveprofessor.com/cve/CVE-2026-156537)** | `9.1` | 🔴 CRITICAL | `2026-12-21` | Guard Core before 3.13.0 contains an authentication bypass vulnerability in the require_auth and api_key_auth decorators becaus… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156537) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
