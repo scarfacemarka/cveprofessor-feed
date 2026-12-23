@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-23 19:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-23 21:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -33,6 +33,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-17205](https://cveprofessor.com/cve/CVE-2026-17205)** | `9.8` | 🔴 CRITICAL | `2026-12-23` | IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim F… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-17205) |
 | **[CVE-2026-158987](https://cveprofessor.com/cve/CVE-2026-158987)** | `9.8` | 🔴 CRITICAL | `2026-12-23` | goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticat… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158987) |
 | **[CVE-2026-155818](https://cveprofessor.com/cve/CVE-2026-155818)** | `9.8` | 🔴 CRITICAL | `2026-12-23` | Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection in the s… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155818) |
+| **[CVE-2026-155832](https://cveprofessor.com/cve/CVE-2026-155832)** | `9.8` | 🔴 CRITICAL | `2026-12-23` | NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockT… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155832) |
 | **[CVE-2026-158545](https://cveprofessor.com/cve/CVE-2026-158545)** | `9.6` | 🔴 CRITICAL | `2026-12-23` | A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158545) |
 | **[CVE-2026-19180](https://cveprofessor.com/cve/CVE-2026-19180)** | `9.4` | 🔴 CRITICAL | `2026-12-23` | Missing authentication for critical function vulnerability in XONA CSG. This issue affects CSG: 5.3.0. | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-19180) |
 | **[CVE-2026-154989](https://cveprofessor.com/cve/CVE-2026-154989)** | `9.3` | 🔴 CRITICAL | `2026-12-23` | Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-154989) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-158879](https://cveprofessor.com/cve/CVE-2026-158879)** | `9.1` | 🔴 CRITICAL | `2026-12-23` | InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identit… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158879) |
 | **[CVE-2026-13261](https://cveprofessor.com/cve/CVE-2026-13261)** | `9.1` | 🔴 CRITICAL | `2026-12-23` | IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim F… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-13261) |
 | **[CVE-2026-16820](https://cveprofessor.com/cve/CVE-2026-16820)** | `9.1` | 🔴 CRITICAL | `2026-12-23` | IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim F… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-16820) |
-| **[CVE-2026-19495](https://cveprofessor.com/cve/CVE-2026-19495)** | `9.1` | 🔴 CRITICAL | `2026-12-23` | IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim F… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-19495) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
