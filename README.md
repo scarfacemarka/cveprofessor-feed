@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-23 09:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-23 11:31 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -24,6 +24,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-158483](https://cveprofessor.com/cve/CVE-2026-158483)** | `8.6` | 🟠 HIGH | `2026-12-23` | llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor() that al… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158483) |
 | **[CVE-2026-156462](https://cveprofessor.com/cve/CVE-2026-156462)** | `8.6` | 🟠 HIGH | `2026-12-23` | Missing Authentication for Critical Function vulnerability in Apache APISIX Ingress Controller. Any workload that can reach the… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156462) |
 | **[CVE-2026-156463](https://cveprofessor.com/cve/CVE-2026-156463)** | `8.5` | 🟠 HIGH | `2026-12-23` | Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') vulnerability in Apache APIS… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-156463) |
+| **[CVE-2026-126058](https://cveprofessor.com/cve/CVE-2026-126058)** | `8.3` | 🟠 HIGH | `2026-12-23` | A Missing Authorization vulnerability in Google Cloud Managed Service for Apache Spark prior to 2026-10-24 on Google Cloud Plat… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-126058) |
 | **[CVE-2026-133614](https://cveprofessor.com/cve/CVE-2026-133614)** | `8.2` | 🟠 HIGH | `2026-12-23` | Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San. Tic. A.Ş… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-133614) |
 | **[CVE-2026-158315](https://cveprofessor.com/cve/CVE-2026-158315)** | `8.1` | 🟠 HIGH | `2026-12-23` | Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior to 1.4.5, 1.6.73, and 1.7.24… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158315) |
 | **[CVE-2026-149704](https://cveprofessor.com/cve/CVE-2026-149704)** | `8.1` | 🟠 HIGH | `2026-12-23` | The Easy PayPal Events & Tickets plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions up to, and in… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-149704) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-158151](https://cveprofessor.com/cve/CVE-2026-158151)** | `7.5` | 🟠 HIGH | `2026-12-23` | A vulnerability was determined in Netcore POWER 8L 3.0.8.904. This affects the function detect_connect_type/nc_uiname2if of the… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158151) |
 | **[CVE-2026-138762](https://cveprofessor.com/cve/CVE-2026-138762)** | `7.5` | 🟠 HIGH | `2026-12-23` | Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerability in th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138762) |
 | **[CVE-2026-138763](https://cveprofessor.com/cve/CVE-2026-138763)** | `7.5` | 🟠 HIGH | `2026-12-23` | Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerability in th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138763) |
-| **[CVE-2026-138757](https://cveprofessor.com/cve/CVE-2026-138757)** | `7.5` | 🟠 HIGH | `2026-12-23` | Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerability in th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138757) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
