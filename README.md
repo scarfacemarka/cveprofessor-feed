@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-23 21:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-24 00:12 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -36,6 +36,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-155832](https://cveprofessor.com/cve/CVE-2026-155832)** | `9.8` | 🔴 CRITICAL | `2026-12-23` | NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in the blockT… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155832) |
 | **[CVE-2026-158545](https://cveprofessor.com/cve/CVE-2026-158545)** | `9.6` | 🔴 CRITICAL | `2026-12-23` | A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158545) |
 | **[CVE-2026-19180](https://cveprofessor.com/cve/CVE-2026-19180)** | `9.4` | 🔴 CRITICAL | `2026-12-23` | Missing authentication for critical function vulnerability in XONA CSG. This issue affects CSG: 5.3.0. | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-19180) |
+| **[CVE-2026-159120](https://cveprofessor.com/cve/CVE-2026-159120)** | `9.4` | 🔴 CRITICAL | `2026-12-23` | A flaw in password reset handling in the Ops Manager login service can expose a valid password reset credential to an unauthent… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159120) |
 | **[CVE-2026-154989](https://cveprofessor.com/cve/CVE-2026-154989)** | `9.3` | 🔴 CRITICAL | `2026-12-23` | Joomla Extension - storejextensions.org - Unauthenticated SQL injection in heatmap view in JRealtime Analytics extension 1.0.0-… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-154989) |
 | **[CVE-2026-154967](https://cveprofessor.com/cve/CVE-2026-154967)** | `9.3` | 🔴 CRITICAL | `2026-12-23` | Joomla Extension - yootheme.com - Unauthenticated remote code execution via GraphQL directives in YOOtheme Pro 4.5.0-4.5.36, 5.… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-154967) |
 | **[CVE-2026-158933](https://cveprofessor.com/cve/CVE-2026-158933)** | `9.3` | 🟠 HIGH | `2026-12-23` | Gravitee API Management 4.4.0 before 4.10.44, 4.11.0 before 4.11.41, 4.12.0 before 4.12.35, 4.13.0 before 4.13.13, and 4.14.0 b… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158933) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-144413](https://cveprofessor.com/cve/CVE-2026-144413)** | `9.1` | 🔴 CRITICAL | `2026-12-23` | The WooCommerce Multiple Email Recipients plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in al… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-144413) |
 | **[CVE-2026-158879](https://cveprofessor.com/cve/CVE-2026-158879)** | `9.1` | 🔴 CRITICAL | `2026-12-23` | InsForge through 2.3.5 contains an authentication bypass vulnerability in findOrCreateThirdPartyUser() that links OAuth identit… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158879) |
 | **[CVE-2026-13261](https://cveprofessor.com/cve/CVE-2026-13261)** | `9.1` | 🔴 CRITICAL | `2026-12-23` | IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim F… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-13261) |
-| **[CVE-2026-16820](https://cveprofessor.com/cve/CVE-2026-16820)** | `9.1` | 🔴 CRITICAL | `2026-12-23` | IBM Security Verify Access 10.0 through 10.0.9.4 Interim Fix 001 and IBM Verify Identity Access 11.0 through 11.0.3.2 Interim F… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-16820) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
