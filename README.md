@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-24 16:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-24 19:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -34,6 +34,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-143923](https://cveprofessor.com/cve/CVE-2026-143923)** | `8.8` | 🟠 HIGH | `2026-12-24` | Dell Unisphere for PowerMax contains an SQL injection vulnerability in the system database backup REST API. An authenticated re… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-143923) |
 | **[CVE-2026-157950](https://cveprofessor.com/cve/CVE-2026-157950)** | `8.8` | 🟠 HIGH | `2026-12-24` | A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue occurs b… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-157950) |
 | **[CVE-2026-159510](https://cveprofessor.com/cve/CVE-2026-159510)** | `8.8` | 🟠 HIGH | `2026-12-24` | treg (tools-registry) 0.1.0 before 0.28.0 contains an argument injection vulnerability in run_tool_server() that allows authent… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159510) |
+| **[CVE-2026-159548](https://cveprofessor.com/cve/CVE-2026-159548)** | `8.8` | 🟠 HIGH | `2026-12-24` | A flaw was found in the OpenShift PTP Operator. When OLMv0 role aggregation is enabled, a user with namespace edit or admin can… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159548) |
 | **[CVE-2026-159231](https://cveprofessor.com/cve/CVE-2026-159231)** | `8.7` | 🟠 HIGH | `2026-12-24` | Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflow. NOTE: ANT-2026-CGDTNDZ9 was a se… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159231) |
 | **[CVE-2026-159262](https://cveprofessor.com/cve/CVE-2026-159262)** | `8.7` | 🟠 HIGH | `2026-12-24` | The ProxySettings Pydantic model in lookyloo-models accepted a user-supplied 'bypass' field that was passed through to Playwrig… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159262) |
 | **[CVE-2026-155579](https://cveprofessor.com/cve/CVE-2026-155579)** | `8.7` | 🟠 HIGH | `2026-12-24` | Joomla Extension - joomcoder.com - Unauthenticated arbitrary file download through Video field in JoomCCK extension 1.0-6.4.8 -… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155579) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-159432](https://cveprofessor.com/cve/CVE-2026-159432)** | `8.6` | 🟠 HIGH | `2026-12-24` | Zr.Admin.NET through 4.0.0 contains an authorization bypass vulnerability that allows authenticated operators to modify users o… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159432) |
 | **[CVE-2026-159435](https://cveprofessor.com/cve/CVE-2026-159435)** | `8.6` | 🟠 HIGH | `2026-12-24` | rConfig Core 8.0.0 before 8.3.11 and rConfig Pro 8.0.0 before 8.5.1 contain an authentication bypass vulnerability in ResetPass… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159435) |
 | **[CVE-2026-159141](https://cveprofessor.com/cve/CVE-2026-159141)** | `8.3` | 🟠 HIGH | `2026-12-24` | FileGator 8.0.0-rc1 before 8.1.3 contains an authentication bypass vulnerability in Provider.fetch() that caches SQL user looku… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159141) |
-| **[CVE-2026-159155](https://cveprofessor.com/cve/CVE-2026-159155)** | `8.3` | 🟠 HIGH | `2026-12-24` | Netmaker 0.26.0 before 1.8.0 contains an authorization bypass vulnerability that allows authenticated users to access other net… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159155) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
