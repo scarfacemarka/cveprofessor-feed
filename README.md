@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-26 07:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-26 09:23 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -23,6 +23,8 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-111796](https://cveprofessor.com/cve/CVE-2026-111796)** | `8.9` | 🟠 HIGH | `2026-12-26` | SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting (XSS) vulnerability in its forum component. Th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-111796) |
 | **[CVE-2026-160117](https://cveprofessor.com/cve/CVE-2026-160117)** | `8.8` | 🟠 HIGH | `2026-12-26` | Cloud Commander 19.20.2 before 19.23.2 contains a path traversal vulnerability in onPUT() of server/rest/index.js because the n… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160117) |
 | **[CVE-2026-160127](https://cveprofessor.com/cve/CVE-2026-160127)** | `8.8` | 🟠 HIGH | `2026-12-26` | wvp-GB28181-pro through v2.7.4-20260107 contains a missing authorization vulnerability in UserApiKeyController that allows auth… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160127) |
+| **[CVE-2026-158759](https://cveprofessor.com/cve/CVE-2026-158759)** | `8.8` | 🟠 HIGH | `2026-12-26` | Cross-Site Request Forgery (CSRF) vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Cross Site… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158759) |
+| **[CVE-2026-159023](https://cveprofessor.com/cve/CVE-2026-159023)** | `8.8` | 🟠 HIGH | `2026-12-26` | Cross-Site Request Forgery (CSRF) vulnerability in Xfinitysoft Order Limit for WooCommerce wc-order-limit-lite allows Cross Sit… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159023) |
 | **[CVE-2026-160083](https://cveprofessor.com/cve/CVE-2026-160083)** | `8.7` | 🟠 HIGH | `2026-12-26` | Moyasar Payments before 8.4.4 contains a payment verification bypass in handle_callback() that marks WooCommerce orders as paid… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160083) |
 | **[CVE-2026-160089](https://cveprofessor.com/cve/CVE-2026-160089)** | `8.7` | 🟠 HIGH | `2026-12-26` | CharLS 1.0 before 2.4.6 contains a heap buffer over-read in jls_codec_factory::create_codec() that selects a single-component c… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160089) |
 | **[CVE-2026-160094](https://cveprofessor.com/cve/CVE-2026-160094)** | `8.7` | 🟠 HIGH | `2026-12-26` | Node-Media-Server before 4.4.8 contains a null pointer dereference vulnerability in WebSocket-FLV handling that allows unauthen… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160094) |
@@ -44,8 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-160101](https://cveprofessor.com/cve/CVE-2026-160101)** | `8.1` | 🟠 HIGH | `2026-12-26` | Komodo before 2.4.0 contains a path traversal vulnerability in write_sync_file_contents_on_host() that allows authenticated use… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160101) |
 | **[CVE-2026-100226](https://cveprofessor.com/cve/CVE-2026-100226)** | `7.8` | 🟠 HIGH | `2026-12-26` | In Input Leap (aka input-leap) through 3.0.3 on Windows, local users can execute commands as NT AUTHORITY\SYSTEM because IPC on… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-100226) |
 | **[CVE-2026-160113](https://cveprofessor.com/cve/CVE-2026-160113)** | `7.6` | 🟠 HIGH | `2026-12-26` | Password Pusher before 2.20.3 contains a cross-site request forgery vulnerability that allows same-site attackers to bypass aut… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160113) |
-| **[CVE-2026-151949](https://cveprofessor.com/cve/CVE-2026-151949)** | `7.5` | 🟠 HIGH | `2026-12-26` | Veraison Services is a set of attestation verification services based on Veraison components. Prior to 0.0.261000, potentially… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-151949) |
-| **[CVE-2026-152000](https://cveprofessor.com/cve/CVE-2026-152000)** | `7.5` | 🟠 HIGH | `2026-12-26` | Veraison Services is a set of attestation verification services based on Veraison components. Prior to 0.0.261000, the RIOT sch… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-152000) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
