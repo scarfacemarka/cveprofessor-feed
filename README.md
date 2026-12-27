@@ -2,10 +2,11 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-26 23:01 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-27 01:22 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **[CVE-2026-160136](https://cveprofessor.com/cve/CVE-2026-160136)** | `7.3` | 🟠 HIGH | `2026-12-27` | A vulnerability was found in heshengtao super-agent-party up to 0.4.3. Affected by this issue is some unknown functionality of… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160136) |
 | **[CVE-2026-146900](https://cveprofessor.com/cve/CVE-2026-146900)** | `9.9` | 🔴 CRITICAL | `2026-12-26` | In Solace Event Broker before 10.26.11.15216, an integer overflow and resultant heap-based buffer overflow in the web transport… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-146900) |
 | **[CVE-2026-150062](https://cveprofessor.com/cve/CVE-2026-150062)** | `9.8` | 🔴 CRITICAL | `2026-12-26` | Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowin… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-150062) |
 | **[CVE-2026-103052](https://cveprofessor.com/cve/CVE-2026-103052)** | `9.8` | 🔴 CRITICAL | `2026-12-26` | In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web service,… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-103052) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-160203](https://cveprofessor.com/cve/CVE-2026-160203)** | `8.8` | 🟠 HIGH | `2026-12-26` | The Indie Stone Project Zomboid before Build 42.23 contains a path traversal vulnerability in ServerSettings.saveSpawnPointsFil… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160203) |
 | **[CVE-2026-160206](https://cveprofessor.com/cve/CVE-2026-160206)** | `8.8` | 🟠 HIGH | `2026-12-26` | Kener 4.0.23 before 4.3.2 contains an incorrect authorization vulnerability that allows users with users.write permission to ch… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160206) |
 | **[CVE-2026-160231](https://cveprofessor.com/cve/CVE-2026-160231)** | `8.8` | 🟠 HIGH | `2026-12-26` | Ryot 7.4.0 before 10.7.1 contains an incorrect authorization vulnerability that treats public profile and shared access link se… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160231) |
-| **[CVE-2026-160237](https://cveprofessor.com/cve/CVE-2026-160237)** | `8.8` | 🟠 HIGH | `2026-12-26` | PwnDrop through 1.0.1 contains a missing authorization vulnerability in Server.ServeHTTP() that routes requests with a Translat… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160237) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
