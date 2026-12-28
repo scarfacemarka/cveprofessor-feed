@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-28 08:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-28 11:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -14,6 +14,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-160675](https://cveprofessor.com/cve/CVE-2026-160675)** | `9.8` | 🔴 CRITICAL | `2026-12-28` | Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows at… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160675) |
 | **[CVE-2026-138599](https://cveprofessor.com/cve/CVE-2026-138599)** | `9.8` | 🔴 CRITICAL | `2026-12-28` | Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code r… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-138599) |
 | **[CVE-2026-160690](https://cveprofessor.com/cve/CVE-2026-160690)** | `9.6` | 🔴 CRITICAL | `2026-12-28` | Geode Server (geode-sdk/server) 0.36.0 before 0.61.2 does not verify that a GitHub access token submitted to the POST /v1/login… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160690) |
+| **[CVE-2026-149663](https://cveprofessor.com/cve/CVE-2026-149663)** | `9.4` | 🔴 CRITICAL | `2026-12-28` | Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in Lua format and loads them with… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-149663) |
 | **[CVE-2026-157206](https://cveprofessor.com/cve/CVE-2026-157206)** | `9.3` | 🔴 CRITICAL | `2026-12-28` | Path traversal: '/absolute/pathname/here' and Improper neutralization of special elements used in an SQL command ('SQL injectio… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-157206) |
 | **[CVE-2026-160697](https://cveprofessor.com/cve/CVE-2026-160697)** | `9.3` | 🔴 CRITICAL | `2026-12-28` | LeedRSS Leed before 1.16.1 allows unauthenticated remote code execution because the installPlugin action in action.php omits an… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160697) |
 | **[CVE-2026-160465](https://cveprofessor.com/cve/CVE-2026-160465)** | `9.1` | 🔴 CRITICAL | `2026-12-28` | A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an u… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160465) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-160663](https://cveprofessor.com/cve/CVE-2026-160663)** | `8.6` | 🟠 HIGH | `2026-12-28` | Magic before 24.5.19 contains a path traversal vulnerability in the HTTP client slots that allows authenticated users to reach… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160663) |
 | **[CVE-2026-160676](https://cveprofessor.com/cve/CVE-2026-160676)** | `8.6` | 🟠 HIGH | `2026-12-28` | The Magic Cloud MCP module before 1.0.1 contains a missing authorization vulnerability in tools.hl that allows authenticated us… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160676) |
 | **[CVE-2026-160654](https://cveprofessor.com/cve/CVE-2026-160654)** | `8.5` | 🟠 HIGH | `2026-12-28` | Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.eva… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160654) |
-| **[CVE-2026-160661](https://cveprofessor.com/cve/CVE-2026-160661)** | `8.5` | 🟠 HIGH | `2026-12-28` | TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the email_self_asserted backfill migration skip… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160661) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
