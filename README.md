@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-28 18:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-28 20:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -32,6 +32,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-140889](https://cveprofessor.com/cve/CVE-2026-140889)** | `9.3` | 🔴 CRITICAL | `2026-12-28` | In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation templates are vulnerable to stor… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-140889) |
 | **[CVE-2026-160938](https://cveprofessor.com/cve/CVE-2026-160938)** | `9.3` | 🔴 CRITICAL | `2026-12-28` | The XWiki OpenID Connect extension provides various tools to use the OAuth2 and OpenID Connect protocols in XWiki. It is not bu… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160938) |
 | **[CVE-2026-160967](https://cveprofessor.com/cve/CVE-2026-160967)** | `9.3` | 🔴 CRITICAL | `2026-12-28` | TestLink version 1.9.20 and prior contains an unauthenticated code injection vulnerability in install/installNewDB.php that all… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160967) |
+| **[CVE-2026-160357](https://cveprofessor.com/cve/CVE-2026-160357)** | `9.3` | 🔴 CRITICAL | `2026-12-28` | The issue involves the HCP metadata query (MQE Search) interface. The vulnerability results from the combined exploitation of a… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160357) |
 | **[CVE-2026-160850](https://cveprofessor.com/cve/CVE-2026-160850)** | `9.2` | 🟠 HIGH | `2026-12-28` | phpxmlrpc before 4.11.8 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource() that allows malicious X… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160850) |
 | **[CVE-2026-160465](https://cveprofessor.com/cve/CVE-2026-160465)** | `9.1` | 🔴 CRITICAL | `2026-12-28` | A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an u… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160465) |
 | **[CVE-2026-160694](https://cveprofessor.com/cve/CVE-2026-160694)** | `9.1` | 🔴 CRITICAL | `2026-12-28` | ITfoxtec.Identity.Saml2 before 4.23.1 verifies the signature of an HTTP-Redirect binding message over a query string rebuilt by… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160694) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-137693](https://cveprofessor.com/cve/CVE-2026-137693)** | `8.8` | 🟠 HIGH | `2026-12-28` | Tera Term and UTF-8 TeraTerm Pro provided by TeraTerm Project contain an out-of-bounds write vulnerability. If a user connects… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-137693) |
 | **[CVE-2026-160695](https://cveprofessor.com/cve/CVE-2026-160695)** | `8.8` | 🟠 HIGH | `2026-12-28` | The local API server in BloopAI Vibe Kanban (npm package vibe-kanban) before 0.1.47 listens on 127.0.0.1 without authentication… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160695) |
 | **[CVE-2026-158931](https://cveprofessor.com/cve/CVE-2026-158931)** | `8.8` | 🟠 HIGH | `2026-12-28` | Joomla Extension - vcmb.fr - Missing authorization for direct storage access in ContentBuilder NG extension 6.1.8-6.1.22.5 - Fr… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-158931) |
-| **[CVE-2026-155828](https://cveprofessor.com/cve/CVE-2026-155828)** | `8.8` | 🟠 HIGH | `2026-12-28` | ProxMenux Monitor from 1.2.9 prior to 1.3.1 contains an OS command injection vulnerability in the Borg backup destination setti… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-155828) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
