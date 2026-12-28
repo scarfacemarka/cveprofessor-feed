@@ -2,12 +2,13 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-28 06:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-28 08:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | **[CVE-2026-160651](https://cveprofessor.com/cve/CVE-2026-160651)** | `10.0` | 🔴 CRITICAL | `2026-12-28` | sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword()… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160651) |
 | **[CVE-2026-160487](https://cveprofessor.com/cve/CVE-2026-160487)** | `10.0` | 🔴 CRITICAL | `2026-12-28` | A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160487) |
+| **[CVE-2026-160603](https://cveprofessor.com/cve/CVE-2026-160603)** | `10.0` | 🔴 CRITICAL | `2026-12-28` | A vulnerability was detected in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160603) |
 | **[CVE-2026-160464](https://cveprofessor.com/cve/CVE-2026-160464)** | `9.9` | 🔴 CRITICAL | `2026-12-28` | A security flaw has been discovered in GL.iNet AR150, SF1200, S1300 and USB150 3.216/3.218. Impacted is an unknown function of… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160464) |
 | **[CVE-2026-160657](https://cveprofessor.com/cve/CVE-2026-160657)** | `9.8` | 🔴 CRITICAL | `2026-12-28` | Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unau… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160657) |
 | **[CVE-2026-160675](https://cveprofessor.com/cve/CVE-2026-160675)** | `9.8` | 🔴 CRITICAL | `2026-12-28` | Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows at… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160675) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-160676](https://cveprofessor.com/cve/CVE-2026-160676)** | `8.6` | 🟠 HIGH | `2026-12-28` | The Magic Cloud MCP module before 1.0.1 contains a missing authorization vulnerability in tools.hl that allows authenticated us… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160676) |
 | **[CVE-2026-160654](https://cveprofessor.com/cve/CVE-2026-160654)** | `8.5` | 🟠 HIGH | `2026-12-28` | Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.eva… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160654) |
 | **[CVE-2026-160661](https://cveprofessor.com/cve/CVE-2026-160661)** | `8.5` | 🟠 HIGH | `2026-12-28` | TREK 5.0.0 before 5.2.0 contains an authentication bypass vulnerability because the email_self_asserted backfill migration skip… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160661) |
-| **[CVE-2026-160673](https://cveprofessor.com/cve/CVE-2026-160673)** | `8.4` | 🟠 HIGH | `2026-12-28` | Magic through 24.5.19 contains a cross-site scripting vulnerability in the dashboard because oidcAuthorizeUrl() in oidc.ts buil… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160673) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
