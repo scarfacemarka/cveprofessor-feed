@@ -2,13 +2,16 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-30 00:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-30 02:22 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | **[CVE-2026-161538](https://cveprofessor.com/cve/CVE-2026-161538)** | `10.0` | 🔴 CRITICAL | `2026-12-30` | A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the comp… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161538) |
 | **[CVE-2026-161581](https://cveprofessor.com/cve/CVE-2026-161581)** | `10.0` | 🔴 CRITICAL | `2026-12-30` | A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of t… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161581) |
 | **[CVE-2023-54432](https://cveprofessor.com/cve/CVE-2023-54432)** | `9.8` | 🔴 CRITICAL | `2026-12-30` | PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2023-54432) |
+| **[CVE-2026-162317](https://cveprofessor.com/cve/CVE-2026-162317)** | `8.2` | 🟠 HIGH | `2026-12-30` | The OneAPI has an Inadequate Encryption Strength vulnerability. Unauthenticated remote attackers can capture the network traffi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162317) |
+| **[CVE-2026-161540](https://cveprofessor.com/cve/CVE-2026-161540)** | `7.3` | 🟠 HIGH | `2026-12-30` | A vulnerability was found in Xinhu Rainrock RockOA up to 2.7.7. This vulnerability affects the function backAction of the file… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161540) |
+| **[CVE-2026-162301](https://cveprofessor.com/cve/CVE-2026-162301)** | `7.3` | 🟠 HIGH | `2026-12-30` | TubeHaus server before 3.1.0 contains an incorrect authorization vulnerability in public_blocked() that allows unauthenticated… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162301) |
 | **[CVE-2026-149358](https://cveprofessor.com/cve/CVE-2026-149358)** | `9.0` | 🚨 KEV | `2026-12-29` | CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web man… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-149358) |
 | **[CVE-2026-161531](https://cveprofessor.com/cve/CVE-2026-161531)** | `10.0` | 🔴 CRITICAL | `2026-12-29` | A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component htt… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161531) |
 | **[CVE-2026-161499](https://cveprofessor.com/cve/CVE-2026-161499)** | `9.9` | 🔴 CRITICAL | `2026-12-29` | A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161499) |
@@ -43,9 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-161321](https://cveprofessor.com/cve/CVE-2026-161321)** | `9.2` | 🔴 CRITICAL | `2026-12-29` | eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group).… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161321) |
 | **[CVE-2026-162076](https://cveprofessor.com/cve/CVE-2026-162076)** | `9.2` | 🔴 CRITICAL | `2026-12-29` | Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in rasa/core/agent.py that allows… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162076) |
 | **[CVE-2026-162279](https://cveprofessor.com/cve/CVE-2026-162279)** | `9.2` | 🔴 CRITICAL | `2026-12-29` | debug provides debugging functionality for Ruby. Prior to 1.11.2, debug does not enforce a configured connection cookie for DAP… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162279) |
-| **[CVE-2026-162280](https://cveprofessor.com/cve/CVE-2026-162280)** | `9.2` | 🔴 CRITICAL | `2026-12-29` | debug provides debugging functionality for Ruby. From 1.6.0 until 1.11.2, debug improperly accepts an rdbg greeting that sends… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162280) |
-| **[CVE-2026-161355](https://cveprofessor.com/cve/CVE-2026-161355)** | `9.2` | 🟠 HIGH | `2026-12-29` | Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161355) |
-| **[CVE-2026-162003](https://cveprofessor.com/cve/CVE-2026-162003)** | `9.1` | 🔴 CRITICAL | `2026-12-29` | HentaiPark 0.14.5 before 0.17.3 contains an authentication bypass vulnerability in the Web build API server because the onReque… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162003) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
