@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-30 19:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-30 22:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -16,6 +16,8 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-162177](https://cveprofessor.com/cve/CVE-2026-162177)** | `9.9` | 🔴 CRITICAL | `2026-12-30` | A vulnerability was detected in Mercury MNVR816 3.0.1.0.6. This vulnerability affects unknown code of the file /usr/bin/dsd. Th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162177) |
 | **[CVE-2026-162178](https://cveprofessor.com/cve/CVE-2026-162178)** | `9.9` | 🔴 CRITICAL | `2026-12-30` | A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. This issue affects the function getVpnAccountCfg of the file /ww… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162178) |
 | **[CVE-2023-54432](https://cveprofessor.com/cve/CVE-2023-54432)** | `9.8` | 🔴 CRITICAL | `2026-12-30` | PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2023-54432) |
+| **[CVE-2026-110272](https://cveprofessor.com/cve/CVE-2026-110272)** | `9.8` | 🔴 CRITICAL | `2026-12-30` | Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and PSGI even if the… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-110272) |
+| **[CVE-2026-160261](https://cveprofessor.com/cve/CVE-2026-160261)** | `9.8` | 🔴 CRITICAL | `2026-12-30` | Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target server when a proxy tunnel is reused. Mojo::… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160261) |
 | **[CVE-2026-160305](https://cveprofessor.com/cve/CVE-2026-160305)** | `9.8` | 🔴 CRITICAL | `2026-12-30` | Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated chunked responses as complete in th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160305) |
 | **[CVE-2026-160322](https://cveprofessor.com/cve/CVE-2026-160322)** | `9.8` | 🔴 CRITICAL | `2026-12-30` | Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS handshake open without a timeout. Mo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160322) |
 | **[CVE-2026-160434](https://cveprofessor.com/cve/CVE-2026-160434)** | `9.8` | 🔴 CRITICAL | `2026-12-30` | Mojolicious::Routes::Pattern versions before 9.56 for Perl do not escape placeholder values in generated paths. Mojolicious::Ro… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160434) |
@@ -44,8 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-162356](https://cveprofessor.com/cve/CVE-2026-162356)** | `9.6` | 🔴 CRITICAL | `2026-12-30` | A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in Un… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162356) |
 | **[CVE-2026-162579](https://cveprofessor.com/cve/CVE-2026-162579)** | `9.4` | 🔴 CRITICAL | `2026-12-30` | Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162579) |
 | **[CVE-2026-160460](https://cveprofessor.com/cve/CVE-2026-160460)** | `9.4` | 🔴 CRITICAL | `2026-12-30` | An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160460) |
-| **[CVE-2026-157129](https://cveprofessor.com/cve/CVE-2026-157129)** | `9.3` | 🔴 CRITICAL | `2026-12-30` | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Jegstudio Gutenverse gute… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-157129) |
-| **[CVE-2026-159673](https://cveprofessor.com/cve/CVE-2026-159673)** | `9.3` | 🔴 CRITICAL | `2026-12-30` | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Cryout Creations Tempera… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-159673) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
