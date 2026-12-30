@@ -2,14 +2,14 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-30 02:22 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-30 05:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
 | **[CVE-2026-161538](https://cveprofessor.com/cve/CVE-2026-161538)** | `10.0` | 🔴 CRITICAL | `2026-12-30` | A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the comp… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161538) |
 | **[CVE-2026-161581](https://cveprofessor.com/cve/CVE-2026-161581)** | `10.0` | 🔴 CRITICAL | `2026-12-30` | A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of t… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161581) |
 | **[CVE-2023-54432](https://cveprofessor.com/cve/CVE-2023-54432)** | `9.8` | 🔴 CRITICAL | `2026-12-30` | PGYER CodeFever before commit 21078db contains an authentication bypass vulnerability that allows unauthenticated attackers to… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2023-54432) |
-| **[CVE-2026-162317](https://cveprofessor.com/cve/CVE-2026-162317)** | `8.2` | 🟠 HIGH | `2026-12-30` | The OneAPI has an Inadequate Encryption Strength vulnerability. Unauthenticated remote attackers can capture the network traffi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162317) |
+| **[CVE-2026-162324](https://cveprofessor.com/cve/CVE-2026-162324)** | `8.1` | 🟠 HIGH | `2026-12-30` | musl libc before 1.2.7, when an untrusted regular expression is used with regcomp, has multiple integer overflows, possibly lea… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162324) |
 | **[CVE-2026-161540](https://cveprofessor.com/cve/CVE-2026-161540)** | `7.3` | 🟠 HIGH | `2026-12-30` | A vulnerability was found in Xinhu Rainrock RockOA up to 2.7.7. This vulnerability affects the function backAction of the file… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161540) |
 | **[CVE-2026-162301](https://cveprofessor.com/cve/CVE-2026-162301)** | `7.3` | 🟠 HIGH | `2026-12-30` | TubeHaus server before 3.1.0 contains an incorrect authorization vulnerability in public_blocked() that allows unauthenticated… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162301) |
 | **[CVE-2026-149358](https://cveprofessor.com/cve/CVE-2026-149358)** | `9.0` | 🚨 KEV | `2026-12-29` | CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web man… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-149358) |
