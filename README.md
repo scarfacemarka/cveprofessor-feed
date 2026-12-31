@@ -2,10 +2,11 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-30 22:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-31 00:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **[CVE-2026-162796](https://cveprofessor.com/cve/CVE-2026-162796)** | `0.0` | 🟠 HIGH | `2026-12-31` | ### Impact An attacker on the network path between `pumactl` and a Puma control server reached over `ssl://` can steal the cont… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162796) |
 | **[CVE-2026-161538](https://cveprofessor.com/cve/CVE-2026-161538)** | `10.0` | 🔴 CRITICAL | `2026-12-30` | A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the comp… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161538) |
 | **[CVE-2026-161581](https://cveprofessor.com/cve/CVE-2026-161581)** | `10.0` | 🔴 CRITICAL | `2026-12-30` | A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of t… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-161581) |
 | **[CVE-2026-162121](https://cveprofessor.com/cve/CVE-2026-162121)** | `10.0` | 🔴 CRITICAL | `2026-12-30` | A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124. The impacted element is an unknown function of the fi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162121) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-162355](https://cveprofessor.com/cve/CVE-2026-162355)** | `9.6` | 🔴 CRITICAL | `2026-12-30` | A malicious actor with access to the network and low privileges could exploit an External Control of File Name or Path vulnerab… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162355) |
 | **[CVE-2026-162356](https://cveprofessor.com/cve/CVE-2026-162356)** | `9.6` | 🔴 CRITICAL | `2026-12-30` | A malicious actor with access to the network and low privileges could exploit a Missing Authorization vulnerability found in Un… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162356) |
 | **[CVE-2026-162579](https://cveprofessor.com/cve/CVE-2026-162579)** | `9.4` | 🔴 CRITICAL | `2026-12-30` | Dograh before 1.56.0 contains an incorrect permission assignment vulnerability in its MinIO storage backend that grants anonymo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162579) |
-| **[CVE-2026-160460](https://cveprofessor.com/cve/CVE-2026-160460)** | `9.4` | 🔴 CRITICAL | `2026-12-30` | An issue has been discovered in Langfuse that, under certain conditions, could allow an authenticated user with dataset-editing… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160460) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
