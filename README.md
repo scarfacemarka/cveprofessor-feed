@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-31 20:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-31 23:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -26,6 +26,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-162739](https://cveprofessor.com/cve/CVE-2026-162739)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function Lan1_SetIpv4Static… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162739) |
 | **[CVE-2026-162740](https://cveprofessor.com/cve/CVE-2026-162740)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162740) |
 | **[CVE-2026-162750](https://cveprofessor.com/cve/CVE-2026-162750)** | `9.9` | 🔴 CRITICAL | `2026-12-31` | A security flaw has been discovered in InHand Networks IR302 up to 3.5.119. Affected by this issue is some unknown functionalit… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162750) |
+| **[CVE-2026-162950](https://cveprofessor.com/cve/CVE-2026-162950)** | `9.9` | 🔴 CRITICAL | `2026-12-31` | A weakness has been identified in Tenda AC15 15.03.05.19. Affected by this vulnerability is the function fromSetWirelessRepeat… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162950) |
 | **[CVE-2022-51038](https://cveprofessor.com/cve/CVE-2022-51038)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attack… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2022-51038) |
 | **[CVE-2026-162879](https://cveprofessor.com/cve/CVE-2026-162879)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints tha… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162879) |
 | **[CVE-2026-162911](https://cveprofessor.com/cve/CVE-2026-162911)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162911) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-162896](https://cveprofessor.com/cve/CVE-2026-162896)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | OAuth2 Proxy 7.5.1 before 7.15.5 contains an authentication bypass vulnerability that allows unauthenticated attackers to reach… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162896) |
 | **[CVE-2026-52351](https://cveprofessor.com/cve/CVE-2026-52351)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAnd… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-52351) |
 | **[CVE-2026-128800](https://cveprofessor.com/cve/CVE-2026-128800)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware version before 16.0.3.0 allo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128800) |
-| **[CVE-2026-152453](https://cveprofessor.com/cve/CVE-2026-152453)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in impleCode Product Catalog… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-152453) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
