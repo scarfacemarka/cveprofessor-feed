@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-31 15:11 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-31 18:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -44,8 +44,8 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-128800](https://cveprofessor.com/cve/CVE-2026-128800)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware version before 16.0.3.0 allo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128800) |
 | **[CVE-2026-152453](https://cveprofessor.com/cve/CVE-2026-152453)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in impleCode Product Catalog… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-152453) |
 | **[CVE-2026-162643](https://cveprofessor.com/cve/CVE-2026-162643)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | A flaw has been found in DVDFab Passkey 8.0.3.10. The affected element is an unknown function in the library DVDFAB.SYS. This m… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162643) |
+| **[CVE-2026-163604](https://cveprofessor.com/cve/CVE-2026-163604)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToA… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163604) |
 | **[CVE-2026-162808](https://cveprofessor.com/cve/CVE-2026-162808)** | `9.2` | 🔴 CRITICAL | `2026-12-31` | BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers to brute force the… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162808) |
-| **[CVE-2026-162900](https://cveprofessor.com/cve/CVE-2026-162900)** | `9.2` | 🔴 CRITICAL | `2026-12-31` | Gately 0.3.0 before 0.8.3 contains an authentication bypass vulnerability in GitHub sign-in that allows attackers to spoof allo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162900) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
