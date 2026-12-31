@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-31 18:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-31 20:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -35,6 +35,9 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-163473](https://cveprofessor.com/cve/CVE-2026-163473)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | Stormkit before 2026.09.29.1 contains a missing authentication vulnerability in the GET /admin/git/github/callback handler that… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163473) |
 | **[CVE-2026-163474](https://cveprofessor.com/cve/CVE-2026-163474)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | Stormkit before 2026.09.28.1 contains a missing authentication vulnerability in handlerInboundWebhooks() that allows unauthenti… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163474) |
 | **[CVE-2026-163527](https://cveprofessor.com/cve/CVE-2026-163527)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability that allows unauthenticated attackers… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163527) |
+| **[CVE-2026-163604](https://cveprofessor.com/cve/CVE-2026-163604)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToA… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163604) |
+| **[CVE-2026-163630](https://cveprofessor.com/cve/CVE-2026-163630)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163630) |
+| **[CVE-2026-163672](https://cveprofessor.com/cve/CVE-2026-163672)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in eanygo SadernT. This issu… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163672) |
 | **[CVE-2026-163495](https://cveprofessor.com/cve/CVE-2026-163495)** | `9.4` | 🔴 CRITICAL | `2026-12-31` | ComfyUI-Login before 1.0.1 contains an authentication bypass vulnerability in the check_login_status middleware in password.py… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163495) |
 | **[CVE-2026-162819](https://cveprofessor.com/cve/CVE-2026-162819)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162819) |
 | **[CVE-2026-162826](https://cveprofessor.com/cve/CVE-2026-162826)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162826) |
@@ -43,9 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-52351](https://cveprofessor.com/cve/CVE-2026-52351)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAnd… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-52351) |
 | **[CVE-2026-128800](https://cveprofessor.com/cve/CVE-2026-128800)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | Missing Authentication for Critical Function in the web management API of ICP DAS U-7526M firmware version before 16.0.3.0 allo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128800) |
 | **[CVE-2026-152453](https://cveprofessor.com/cve/CVE-2026-152453)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in impleCode Product Catalog… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-152453) |
-| **[CVE-2026-162643](https://cveprofessor.com/cve/CVE-2026-162643)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | A flaw has been found in DVDFab Passkey 8.0.3.10. The affected element is an unknown function in the library DVDFAB.SYS. This m… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162643) |
-| **[CVE-2026-163604](https://cveprofessor.com/cve/CVE-2026-163604)** | `9.3` | 🔴 CRITICAL | `2026-12-31` | In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, relatedToA… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163604) |
-| **[CVE-2026-162808](https://cveprofessor.com/cve/CVE-2026-162808)** | `9.2` | 🔴 CRITICAL | `2026-12-31` | BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers to brute force the… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162808) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
