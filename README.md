@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2026-12-31 10:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2026-12-31 13:00 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -25,6 +25,7 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-128816](https://cveprofessor.com/cve/CVE-2026-128816)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | OS Command Injection in the WebAllCommandSh function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows re… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128816) |
 | **[CVE-2026-162739](https://cveprofessor.com/cve/CVE-2026-162739)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | A vulnerability was found in ICP DAS UA-2200 1.5.6.5/1.5.9.2. Affected by this vulnerability is the function Lan1_SetIpv4Static… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162739) |
 | **[CVE-2026-162740](https://cveprofessor.com/cve/CVE-2026-162740)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | A vulnerability was determined in ICP DAS UA-5200 1.5.6.5/1.5.8.7. Affected by this issue is the function _GetWebAllLink_ of th… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162740) |
+| **[CVE-2026-162750](https://cveprofessor.com/cve/CVE-2026-162750)** | `9.9` | 🔴 CRITICAL | `2026-12-31` | A security flaw has been discovered in InHand Networks IR302 up to 3.5.119. Affected by this issue is some unknown functionalit… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162750) |
 | **[CVE-2022-51038](https://cveprofessor.com/cve/CVE-2022-51038)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | Virto Commerce Platform 3.0.0 before 3.216.0 contains an authentication bypass vulnerability that allows unauthenticated attack… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2022-51038) |
 | **[CVE-2026-162879](https://cveprofessor.com/cve/CVE-2026-162879)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | Magic before 23.5.19 contains a path traversal vulnerability in the unauthenticated download-pdf and download-txt endpoints tha… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162879) |
 | **[CVE-2026-162911](https://cveprofessor.com/cve/CVE-2026-162911)** | `9.8` | 🔴 CRITICAL | `2026-12-31` | MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162911) |
@@ -45,7 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-162888](https://cveprofessor.com/cve/CVE-2026-162888)** | `9.1` | 🔴 CRITICAL | `2026-12-31` | Semaphore UI before 2.20.23 contains an improper certificate validation vulnerability in tryFindLDAPUser() in api/login.go, whi… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162888) |
 | **[CVE-2026-162892](https://cveprofessor.com/cve/CVE-2026-162892)** | `9.1` | 🔴 CRITICAL | `2026-12-31` | Itsaplan through 2.2.0 contains an improper restriction of excessive authentication attempts vulnerability in packages/auth/src… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162892) |
 | **[CVE-2026-162910](https://cveprofessor.com/cve/CVE-2026-162910)** | `9.0` | 🔴 CRITICAL | `2026-12-31` | MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extens… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162910) |
-| **[CVE-2026-162871](https://cveprofessor.com/cve/CVE-2026-162871)** | `8.8` | 🟠 HIGH | `2026-12-31` | HoosatNetwork HTND 1.0.0 before 2.18.2 binds its unauthenticated gRPC RPC server to all network interfaces when --rpclisten is… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-162871) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
