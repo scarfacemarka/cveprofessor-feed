@@ -2,7 +2,7 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2027-01-01 07:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2027-01-01 10:21 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
@@ -22,6 +22,8 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-163721](https://cveprofessor.com/cve/CVE-2026-163721)** | `8.1` | 🟠 HIGH | `2027-01-01` | parseCommandSite() and setPermissions() in ftpCommandElaborate.c in uFTP through 4.2.0 allow traversal because they concatenate… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163721) |
 | **[CVE-2026-163723](https://cveprofessor.com/cve/CVE-2026-163723)** | `8.1` | 🟠 HIGH | `2027-01-01` | my_realpath(), is_prefix(), and getSafePath() in ftpData.c in uFTP before 4.2.0 fail to confine FTP file operations to the user… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163723) |
 | **[CVE-2026-163734](https://cveprofessor.com/cve/CVE-2026-163734)** | `8.1` | 🟠 HIGH | `2027-01-01` | The webbrowser crate before 1.22 for Rust (i.e., on Unix platforms handled by src/unix.rs) substitutes the caller-supplied URL… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163734) |
+| **[CVE-2027-1979](https://cveprofessor.com/cve/CVE-2027-1979)** | `8.1` | 🟠 HIGH | `2027-01-01` | Postiz identifies a signed-in user by a session cookie. On installations served over HTTPS the cookie was marked to be sent on… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2027-1979) |
+| **[CVE-2027-1980](https://cveprofessor.com/cve/CVE-2027-1980)** | `8.1` | 🟠 HIGH | `2027-01-01` | Postiz uploads large media files to Cloudflare R2 in parts. The browser asks the backend to start an upload, to sign each part… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2027-1980) |
 | **[CVE-2026-163718](https://cveprofessor.com/cve/CVE-2026-163718)** | `7.5` | 🟠 HIGH | `2027-01-01` | evaluateControlChannel() in controlChannel/controlChannel.c (lines 102-131) in uFTP before 4.2.0 has a long loop because it ret… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163718) |
 | **[CVE-2026-163719](https://cveprofessor.com/cve/CVE-2026-163719)** | `7.5` | 🟠 HIGH | `2027-01-01` | evaluateControlChannel() in controlChannel/controlChannel.c in uFTP before 4.2.0 allows slot exhaustion. It calls checkClientCo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163719) |
 | **[CVE-2026-163720](https://cveprofessor.com/cve/CVE-2026-163720)** | `7.5` | 🟠 HIGH | `2027-01-01` | handleThreadReuse() in library/serverHelpers.c in uFTP before 4.2.0 has a race condition. It joins a prior data-channel worker… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163720) |
@@ -44,8 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-128808](https://cveprofessor.com/cve/CVE-2026-128808)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | OS Command Injection in the VariableInformation API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128808) |
 | **[CVE-2026-128809](https://cveprofessor.com/cve/CVE-2026-128809)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | OS Command Injection in the file operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows re… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128809) |
 | **[CVE-2026-128810](https://cveprofessor.com/cve/CVE-2026-128810)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | OS Command Injection in the archive operation function API endpoints of ICP DAS U-7526M firmware version before 16.0.3.0 allows… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128810) |
-| **[CVE-2026-128811](https://cveprofessor.com/cve/CVE-2026-128811)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | OS Command Injection in the Curl function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows remote attack… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128811) |
-| **[CVE-2026-128812](https://cveprofessor.com/cve/CVE-2026-128812)** | `10.0` | 🔴 CRITICAL | `2026-12-31` | OS Command Injection in the MqttConnectionTest function API endpoint of ICP DAS U-7526M firmware version before 16.0.3.0 allows… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-128812) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
