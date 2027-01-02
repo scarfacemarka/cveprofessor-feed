@@ -2,10 +2,13 @@
 
 Automatically updated vulnerability intelligence feed powered by **[CVE Professor](https://cveprofessor.com/)** — featuring real-time CVSS v3/v4 scores, CISA KEV status, AI technical analysis, PoC exploit tracking, and FOFA/Shodan reconnaissance queries.
 
-> **Last Updated:** `2027-01-01 23:20 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
+> **Last Updated:** `2027-01-02 02:10 UTC` · **Full Live Database:** [https://cveprofessor.com](https://cveprofessor.com/) · **RSS Feed:** [feed.xml](https://cveprofessor.com/feed.xml)
 
 | CVE ID | CVSS | Severity | Published | Summary | Technical Analysis |
 | :--- | :---: | :---: | :---: | :--- | :---: |
+| **[CVE-2025-70291](https://cveprofessor.com/cve/CVE-2025-70291)** | `7.5` | 🟠 HIGH | `2027-01-02` | An issue was discovered in Denx U-Boot before 2026.04. An integer overflow and resultant heap-based buffer overflow vulnerabili… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2025-70291) |
+| **[CVE-2026-52057](https://cveprofessor.com/cve/CVE-2026-52057)** | `7.5` | 🟠 HIGH | `2027-01-02` | Cesanta Mongoose before 7.22 has unbounded recursion in mg_der_find_oid() in the builtin TLS stack. The function recursively pr… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-52057) |
+| **[CVE-2026-43923](https://cveprofessor.com/cve/CVE-2026-43923)** | `7.0` | 🟠 HIGH | `2027-01-02` | The Hare standard library runtime before 0.26.0.1 on Linux does not ensure that file descriptors 0, 1, and 2 were open when sta… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-43923) |
 | **[CVE-2026-163802](https://cveprofessor.com/cve/CVE-2026-163802)** | `10.0` | 🔴 CRITICAL | `2027-01-01` | A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alpha… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163802) |
 | **[CVE-2026-160013](https://cveprofessor.com/cve/CVE-2026-160013)** | `9.9` | 🔴 CRITICAL | `2027-01-01` | Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery all… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-160013) |
 | **[CVE-2026-163799](https://cveprofessor.com/cve/CVE-2026-163799)** | `9.9` | 🔴 CRITICAL | `2027-01-01` | A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_W… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163799) |
@@ -43,9 +46,6 @@ Automatically updated vulnerability intelligence feed powered by **[CVE Professo
 | **[CVE-2026-163931](https://cveprofessor.com/cve/CVE-2026-163931)** | `8.7` | 🟠 HIGH | `2027-01-01` | edward before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to r… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163931) |
 | **[CVE-2026-163932](https://cveprofessor.com/cve/CVE-2026-163932)** | `8.7` | 🟠 HIGH | `2027-01-01` | dword before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to re… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163932) |
 | **[CVE-2026-163933](https://cveprofessor.com/cve/CVE-2026-163933)** | `8.7` | 🟠 HIGH | `2027-01-01` | Deepword before 11.0.4 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163933) |
-| **[CVE-2026-163934](https://cveprofessor.com/cve/CVE-2026-163934)** | `8.7` | 🟠 HIGH | `2027-01-01` | qword before 1.1.26 contains a path traversal vulnerability in staticFn() in server/index.js that fails to confine normalized r… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163934) |
-| **[CVE-2026-163954](https://cveprofessor.com/cve/CVE-2026-163954)** | `8.7` | 🟠 HIGH | `2027-01-01` | Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows unauthenticated attackers to crash the pr… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163954) |
-| **[CVE-2026-163801](https://cveprofessor.com/cve/CVE-2026-163801)** | `8.7` | 🟠 HIGH | `2027-01-01` | A flaw has been found in D-Link DAP-1360 6.15E.UB01. This affects an unknown function of the file /cgi-bin/webproc of the compo… | [AI Analysis & PoC](https://cveprofessor.com/cve/CVE-2026-163801) |
 
 ---
 *Maintained automatically by [CVE Professor](https://cveprofessor.com/) — Real-Time CVE & Exploit Intelligence Platform.*
